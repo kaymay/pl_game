@@ -29,6 +29,8 @@ import {
   broadcastBattleStart,
   onPlayerJoined,
   broadcastPlayerJoined,
+  broadcastBattleEnd,
+  onBattleEnd,
 } from '@/lib/battle-multiplayer';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -102,6 +104,7 @@ export default function BattleZonePage() {
   const answerUnsubRef = useRef<(() => void) | null>(null);
   const joinUnsubRef = useRef<(() => void) | null>(null);
   const startUnsubRef = useRef<(() => void) | null>(null);
+  const endUnsubRef = useRef<(() => void) | null>(null);
 
   const allWords = useMemo(() => {
     const cefrFilter = {
@@ -165,6 +168,10 @@ export default function BattleZonePage() {
       startUnsubRef.current();
       startUnsubRef.current = null;
     }
+    if (endUnsubRef.current) {
+      endUnsubRef.current();
+      endUnsubRef.current = null;
+    }
     if (channelRef.current) {
       await closeBattleRoom(channelRef.current);
       channelRef.current = null;
@@ -183,10 +190,9 @@ export default function BattleZonePage() {
 
   const attachRealtimeListeners = useCallback(
     (channel: RealtimeChannel) => {
-      answerUnsubRef.current = onOpponentAnswer(channel, ({ playerId: incomingPlayerId, questionIndex, isCorrect }) => {
+      answerUnsubRef.current = onOpponentAnswer(channel, ({ playerId: incomingPlayerId, isCorrect }) => {
         if (incomingPlayerId === playerId) return;
         if (phaseRef.current !== 'active') return;
-        if (questionIndex !== currentQIndexRef.current) return;
 
         setShowBotAnswer(true);
         setBotTotal((t) => t + 1);
@@ -223,6 +229,13 @@ export default function BattleZonePage() {
         setOpponentConnected(true);
         setIsWaitingForOpponent(false);
         initializeBattle(syncedQuestions);
+      });
+
+      endUnsubRef.current = onBattleEnd(channel, ({ playerId: endPlayerId, correct, total }) => {
+        if (endPlayerId === playerId) return;
+        setBotCorrect(correct);
+        setBotTotal(total);
+        setBotScore(correct);
       });
     },
     [generateBattleQuestions, initializeBattle, playerId, selectedCefr]
@@ -431,6 +444,14 @@ export default function BattleZonePage() {
 
   useEffect(() => {
     if (phase !== 'finished' || sessionPersisted || playerTotal === 0) return;
+
+    if (opponentType === 'player' && multiplayerMode === 'online' && channelRef.current) {
+      void broadcastBattleEnd(channelRef.current, {
+        playerId,
+        correct: playerCorrect,
+        total: playerTotal,
+      });
+    }
 
     const streakData = updateStreak();
     const totalXP = calculateXP(playerCorrect, playerTotal, streakData.currentStreak, 'battle-zone');

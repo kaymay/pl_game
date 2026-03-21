@@ -23,6 +23,12 @@ export interface BattlePresencePayload {
   playerId: string;
 }
 
+export interface BattleEndPayload {
+  playerId: string;
+  correct: number;
+  total: number;
+}
+
 export function isSupabaseConfigured(): boolean {
   return Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
 }
@@ -56,7 +62,7 @@ export async function createBattleRoom(cefrLevel: CEFRLevel): Promise<string> {
   const roomId = randomRoomId();
   const channel = client.channel(`battle-room-${roomId}`, {
     config: {
-      broadcast: { self: false },
+      broadcast: { self: false, ack: true },
     },
   });
 
@@ -77,7 +83,7 @@ export async function joinBattleRoom(roomId: string): Promise<RealtimeChannel> {
   const client = createClient();
   const channel = client.channel(`battle-room-${roomId.toUpperCase()}`, {
     config: {
-      broadcast: { self: false },
+      broadcast: { self: false, ack: true },
     },
   });
 
@@ -176,4 +182,29 @@ export async function broadcastPlayerJoined(channel: RealtimeChannel, payload: B
 export async function closeBattleRoom(channel: RealtimeChannel): Promise<void> {
   if (!isSupabaseConfigured()) return;
   await channel.unsubscribe();
+}
+
+export async function broadcastBattleEnd(
+  channel: RealtimeChannel,
+  payload: BattleEndPayload
+): Promise<void> {
+  assertSupabaseConfigured();
+  await channel.send({
+    type: 'broadcast',
+    event: 'battle-end',
+    payload,
+  });
+}
+
+export function onBattleEnd(
+  channel: RealtimeChannel,
+  callback: (payload: BattleEndPayload) => void
+): () => void {
+  if (!isSupabaseConfigured()) return () => undefined;
+
+  channel.on('broadcast', { event: 'battle-end' }, ({ payload }) => {
+    callback(payload as BattleEndPayload);
+  });
+
+  return () => undefined;
 }
