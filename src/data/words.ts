@@ -612,7 +612,7 @@ const chapterWordsFromBank = (bookId: BookId, chapter: number): Word[] => {
   });
 };
 
-export const WORDS: Word[] = (Object.keys(CHAPTERS) as unknown as BookId[])
+export const WORDS: Word[] = (Object.keys(CHAPTERS).map(Number) as BookId[])
   .flatMap((bookId) => CHAPTERS[bookId].flatMap((ch) => chapterWordsFromBank(bookId, ch.chapter)));
 
 type VerbSeed = {

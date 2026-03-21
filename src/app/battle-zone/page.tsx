@@ -475,8 +475,14 @@ export default function BattleZonePage() {
 
   const currentQuestion = questions[currentQIndex];
   const tugPercent = ((tugPosition + 100) / 200) * 100;
-  const playerWins = playerScore > botScore;
-  const isDraw = playerScore === botScore;
+
+  // Determine winner: compare correct count first, then accuracy as tiebreaker
+  const playerAcc = playerTotal > 0 ? playerCorrect / playerTotal : 0;
+  const botAcc = botTotal > 0 ? botCorrect / botTotal : 0;
+  const playerWins =
+    playerCorrect > botCorrect || (playerCorrect === botCorrect && playerAcc > botAcc);
+  const isDraw = playerCorrect === botCorrect && Math.abs(playerAcc - botAcc) < 0.001;
+
   const isLocalBattle = opponentType === 'player' && multiplayerMode === 'local';
   const isOnlineBattle = opponentType === 'player' && multiplayerMode === 'online';
   const opponentLabel = opponentType === 'bot' ? `Bot (${botDifficulty})` : isLocalBattle ? 'Player 2' : 'Opponent';
