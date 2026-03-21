@@ -23,7 +23,9 @@ import {
   createBattleRoom,
   joinBattleRoom,
   broadcastAnswer,
+  broadcastNextQuestion,
   onOpponentAnswer,
+  onNextQuestion,
   closeBattleRoom,
   onBattleStart,
   broadcastBattleStart,
@@ -41,6 +43,7 @@ import {
   Bot,
   Users,
   Timer,
+  Clock,
   RotateCcw,
   Wifi,
   ArrowLeft,
@@ -48,7 +51,9 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 
-const BATTLE_DURATION = 60;
+const QUESTION_TIME = 3;
+const TOTAL_QUESTIONS = 20;
+const BATTLE_DURATION = QUESTION_TIME * TOTAL_QUESTIONS;
 const CEFR_LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 type BattlePhase = 'setup' | 'countdown' | 'active' | 'syncing' | 'finished';
@@ -69,13 +74,12 @@ export default function BattleZonePage() {
   const [isJoiningRoom, setIsJoiningRoom] = useState(false);
   const [isWaitingForOpponent, setIsWaitingForOpponent] = useState(false);
   const [opponentConnected, setOpponentConnected] = useState(false);
-  const [localTurn, setLocalTurn] = useState<'player1' | 'player2'>('player1');
-  const [showPassScreen, setShowPassScreen] = useState(false);
   const [multiplayerError, setMultiplayerError] = useState<string | null>(null);
 
   const [questions, setQuestions] = useState<MultipleChoiceQuestion[]>([]);
   const [currentQIndex, setCurrentQIndex] = useState(0);
   const [timeRemaining, setTimeRemaining] = useState(BATTLE_DURATION);
+  const [questionTimeLeft, setQuestionTimeLeft] = useState(QUESTION_TIME);
   const [countdownValue, setCountdownValue] = useState(3);
 
   const [playerScore, setPlayerScore] = useState(0);
@@ -88,13 +92,16 @@ export default function BattleZonePage() {
 
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
-  const [showBotAnswer, setShowBotAnswer] = useState(false);
+  const [playerAnswered, setPlayerAnswered] = useState(false);
+  const [player2Answered, setPlayer2Answered] = useState(false);
+  const [player2SelectedAnswer, setPlayer2SelectedAnswer] = useState<number | null>(null);
 
   const [sessionPersisted, setSessionPersisted] = useState(false);
   const [startTime, setStartTime] = useState(0);
   const [wordAttempts, setWordAttempts] = useState<Array<{ wordId: string; correct: boolean }>>([]);
 
   const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const questionTimerRef = useRef<NodeJS.Timeout | null>(null);
   const botTimerRef = useRef<NodeJS.Timeout | null>(null);
   const channelRef = useRef<RealtimeChannel | null>(null);
   const phaseRef = useRef<BattlePhase>('setup');
@@ -102,10 +109,14 @@ export default function BattleZonePage() {
   const hostRef = useRef(false);
   const startedRef = useRef(false);
   const answerUnsubRef = useRef<(() => void) | null>(null);
+  const nextQuestionUnsubRef = useRef<(() => void) | null>(null);
   const joinUnsubRef = useRef<(() => void) | null>(null);
   const startUnsubRef = useRef<(() => void) | null>(null);
   const endUnsubRef = useRef<(() => void) | null>(null);
   const opponentEndReceivedRef = useRef(false);
+
+  const isLocalBattle = opponentType === 'player' && multiplayerMode === 'local';
+  const isOnlineBattle = opponentType === 'player' && multiplayerMode === 'online';
 
   const allWords = useMemo(() => {
     const cefrFilter = {
@@ -121,7 +132,7 @@ export default function BattleZonePage() {
     const usedIds = new Set<string>();
     const pool = shuffleArray(allWords);
     const qs: MultipleChoiceQuestion[] = [];
-    const count = Math.min(40, pool.length);
+    const count = Math.min(TOTAL_QUESTIONS, pool.length);
     for (let i = 0; i < count; i++) {
       qs.push(generateMultipleChoiceQuestion(pool[i], allWords, 'pl-to-en', usedIds));
     }
@@ -132,6 +143,7 @@ export default function BattleZonePage() {
     setQuestions(qs);
     setCurrentQIndex(0);
     setTimeRemaining(BATTLE_DURATION);
+    setQuestionTimeLeft(QUESTION_TIME);
     setPlayerScore(0);
     setPlayerCorrect(0);
     setPlayerTotal(0);
@@ -141,13 +153,13 @@ export default function BattleZonePage() {
     setTugPosition(0);
     setSelectedAnswer(null);
     setIsAnswered(false);
-    setShowBotAnswer(false);
+    setPlayerAnswered(false);
+    setPlayer2Answered(false);
+    setPlayer2SelectedAnswer(null);
     setCountdownValue(3);
     setSessionPersisted(false);
     setStartTime(Date.now());
     setWordAttempts([]);
-    setLocalTurn('player1');
-    setShowPassScreen(false);
     opponentEndReceivedRef.current = false;
     setPhase('countdown');
   }, []);
@@ -161,6 +173,10 @@ export default function BattleZonePage() {
     if (answerUnsubRef.current) {
       answerUnsubRef.current();
       answerUnsubRef.current = null;
+    }
+    if (nextQuestionUnsubRef.current) {
+      nextQuestionUnsubRef.current();
+      nextQuestionUnsubRef.current = null;
     }
     if (joinUnsubRef.current) {
       joinUnsubRef.current();
@@ -196,12 +212,18 @@ export default function BattleZonePage() {
         if (incomingPlayerId === playerId) return;
         if (phaseRef.current !== 'active') return;
 
-        setShowBotAnswer(true);
         setBotTotal((t) => t + 1);
         if (isCorrect) {
           setBotCorrect((c) => c + 1);
           setBotScore((s) => s + 1);
           setTugPosition((p) => Math.max(-100, p - 8));
+        }
+      });
+
+      nextQuestionUnsubRef.current = onNextQuestion(channel, ({ questionIndex: nextIdx }) => {
+        if (phaseRef.current !== 'active') return;
+        if (!hostRef.current) {
+          setCurrentQIndex(nextIdx);
         }
       });
 
@@ -318,6 +340,54 @@ export default function BattleZonePage() {
     return () => clearTimeout(t);
   }, [phase, countdownValue]);
 
+  const advanceQuestion = useCallback(() => {
+    setCurrentQIndex((prevIdx) => {
+      const next = prevIdx + 1;
+      const totalQuestions = Math.min(TOTAL_QUESTIONS, questions.length);
+      if (next >= totalQuestions) {
+        setPhase('syncing');
+        return prevIdx;
+      }
+      if (isOnlineBattle) {
+        if (hostRef.current && channelRef.current) {
+          void broadcastNextQuestion(channelRef.current, {
+            questionIndex: next,
+            timestamp: Date.now(),
+          });
+          return next;
+        }
+        return prevIdx;
+      }
+      return next;
+    });
+  }, [questions.length, isOnlineBattle]);
+
+  useEffect(() => {
+    if (phase !== 'active') return;
+
+    setQuestionTimeLeft(QUESTION_TIME);
+    setPlayerAnswered(false);
+    setPlayer2Answered(false);
+    setPlayer2SelectedAnswer(null);
+    setSelectedAnswer(null);
+    setIsAnswered(false);
+
+    questionTimerRef.current = setInterval(() => {
+      setQuestionTimeLeft((t) => {
+        if (t <= 1) {
+          if (questionTimerRef.current) clearInterval(questionTimerRef.current);
+          advanceQuestion();
+          return 0;
+        }
+        return t - 1;
+      });
+    }, 1000);
+
+    return () => {
+      if (questionTimerRef.current) clearInterval(questionTimerRef.current);
+    };
+  }, [phase, currentQIndex, advanceQuestion]);
+
   useEffect(() => {
     if (phase !== 'active') return;
 
@@ -325,7 +395,6 @@ export default function BattleZonePage() {
       setTimeRemaining((t) => {
         if (t <= 1) {
           if (timerRef.current) clearInterval(timerRef.current);
-          setPhase('syncing');
           return 0;
         }
         return t - 1;
@@ -341,11 +410,10 @@ export default function BattleZonePage() {
     if (phase !== 'active' || !questions[currentQIndex] || opponentType !== 'bot') return;
 
     const q = questions[currentQIndex];
-    const { answerIndex, delayMs } = getBotAnswer(q.correctIndex, q.options.length, botDifficulty);
+    const { answerIndex, delayMs } = getBotAnswer(q.correctIndex, q.options.length, botDifficulty, 2800);
 
     botTimerRef.current = setTimeout(() => {
       const correct = answerIndex === q.correctIndex;
-      setShowBotAnswer(true);
       setBotTotal((t) => t + 1);
       if (correct) {
         setBotCorrect((c) => c + 1);
@@ -359,41 +427,27 @@ export default function BattleZonePage() {
     };
   }, [phase, currentQIndex, questions, botDifficulty, opponentType]);
 
-  const handlePlayerAnswer = (index: number) => {
-    if (isAnswered || phase !== 'active' || showPassScreen) return;
-
+  const handlePlayerAnswer = (index: number, isPlayer2 = false) => {
+    if (phase !== 'active') return;
     const question = questions[currentQIndex];
     if (!question) return;
 
-    if (opponentType === 'player' && multiplayerMode === 'local' && localTurn === 'player2') {
-      setSelectedAnswer(index);
-      setIsAnswered(true);
-
-      const correctPlayer2 = index === question.correctIndex;
+    if (isLocalBattle && isPlayer2) {
+      if (player2Answered) return;
+      setPlayer2Answered(true);
+      setPlayer2SelectedAnswer(index);
+      const correct = index === question.correctIndex;
       setBotTotal((t) => t + 1);
-      if (correctPlayer2) {
+      if (correct) {
         setBotCorrect((c) => c + 1);
         setBotScore((s) => s + 1);
         setTugPosition((p) => Math.max(-100, p - 8));
       }
-
-      setTimeout(() => {
-        setLocalTurn('player1');
-        setSelectedAnswer(null);
-        setIsAnswered(false);
-        setShowBotAnswer(false);
-        setCurrentQIndex((i) => {
-          const next = i + 1;
-          if (next >= questions.length) {
-            setPhase('syncing');
-            if (timerRef.current) clearInterval(timerRef.current);
-          }
-          return next;
-        });
-      }, 800);
       return;
     }
 
+    if (playerAnswered) return;
+    setPlayerAnswered(true);
     setSelectedAnswer(index);
     setIsAnswered(true);
     setPlayerTotal((t) => t + 1);
@@ -409,37 +463,9 @@ export default function BattleZonePage() {
       setTugPosition((p) => Math.max(-100, p - 5));
     }
 
-    if (opponentType === 'player' && multiplayerMode === 'online' && channelRef.current) {
+    if (isOnlineBattle && channelRef.current) {
       void broadcastAnswer(channelRef.current, playerId, currentQIndex, index, correct);
     }
-
-    if (opponentType === 'player' && multiplayerMode === 'local' && localTurn === 'player1') {
-      setTimeout(() => {
-        setShowPassScreen(true);
-      }, 700);
-      return;
-    }
-
-    setTimeout(() => {
-      setSelectedAnswer(null);
-      setIsAnswered(false);
-      setShowBotAnswer(false);
-      setCurrentQIndex((i) => {
-        const next = i + 1;
-        if (next >= questions.length) {
-          setPhase('syncing');
-          if (timerRef.current) clearInterval(timerRef.current);
-        }
-        return next;
-      });
-    }, 800);
-  };
-
-  const continueLocalTurn = () => {
-    setShowPassScreen(false);
-    setSelectedAnswer(null);
-    setIsAnswered(false);
-    setLocalTurn('player2');
   };
 
   const handleReturnToSetup = useCallback(async () => {
@@ -511,12 +537,14 @@ export default function BattleZonePage() {
   useEffect(() => {
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
+      if (questionTimerRef.current) clearInterval(questionTimerRef.current);
       if (botTimerRef.current) clearTimeout(botTimerRef.current);
       void resetRealtimeState();
     };
   }, [resetRealtimeState]);
 
   const currentQuestion = questions[currentQIndex];
+  const totalQuestions = Math.min(TOTAL_QUESTIONS, questions.length);
   const tugPercent = ((tugPosition + 100) / 200) * 100;
 
   // Determine winner: compare correct count first, then accuracy as tiebreaker
@@ -526,8 +554,6 @@ export default function BattleZonePage() {
     playerCorrect > botCorrect || (playerCorrect === botCorrect && playerAcc > botAcc);
   const isDraw = playerCorrect === botCorrect && Math.abs(playerAcc - botAcc) < 0.001;
 
-  const isLocalBattle = opponentType === 'player' && multiplayerMode === 'local';
-  const isOnlineBattle = opponentType === 'player' && multiplayerMode === 'online';
   const opponentLabel = opponentType === 'bot' ? `Bot (${botDifficulty})` : isLocalBattle ? 'Player 2' : 'Opponent';
 
   if (phase === 'setup') {
@@ -834,11 +860,12 @@ export default function BattleZonePage() {
             <Timer className="h-3 w-3" />
             {timeRemaining}s
           </Badge>
+          <Badge variant="outline" className="gap-1">
+            <Clock className="h-3 w-3" />
+            {questionTimeLeft}s
+          </Badge>
           {isOnlineBattle && roomCode && (
             <Badge variant="secondary" className="tracking-wider">Room {roomCode}</Badge>
-          )}
-          {isLocalBattle && (
-            <Badge variant="secondary">Turn: {localTurn === 'player1' ? 'Player 1' : 'Player 2'}</Badge>
           )}
         </div>
         <div className="flex items-center gap-4 text-sm font-medium">
@@ -861,53 +888,104 @@ export default function BattleZonePage() {
         </div>
       </div>
 
-      {isLocalBattle && showPassScreen ? (
-        <div className="rounded-xl border border-border bg-card p-8 text-center space-y-4">
-          <p className="text-sm text-muted-foreground">Pass to Player 2</p>
-          <p className="text-2xl font-bold">Player 1 answered. Hand the device to Player 2.</p>
-          <Button onClick={continueLocalTurn} className="gap-2">
-            <Users className="h-4 w-4" /> Player 2 Ready
-          </Button>
+      <div className="rounded-xl border border-border bg-card p-4 space-y-3">
+        <div className="flex items-center justify-between text-sm">
+          <span className="font-semibold">Question {Math.min(currentQIndex + 1, totalQuestions)}/{totalQuestions}</span>
+          <div className="w-28 h-2 rounded-full bg-muted overflow-hidden">
+            <motion.div
+              className="h-full bg-primary"
+              animate={{ width: `${(questionTimeLeft / QUESTION_TIME) * 100}%` }}
+              transition={{ duration: 0.2 }}
+            />
+          </div>
+        </div>
+        <p className="text-xs text-muted-foreground uppercase tracking-wider text-center">Translate from Polish</p>
+        <p className="text-2xl font-bold text-center">{currentQuestion.prompt}</p>
+      </div>
+
+      {isLocalBattle ? (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+          <div className="rounded-xl border-2 border-blue-500/40 bg-card p-3 space-y-2">
+            <p className="text-sm font-semibold text-blue-600">Player 1</p>
+            <div className="grid grid-cols-1 gap-2">
+              {currentQuestion.options.map((option, idx) => {
+                const isSelected = selectedAnswer === idx;
+                const isCorrectOption = idx === currentQuestion.correctIndex;
+
+                return (
+                  <motion.button
+                    key={`p1-${idx}`}
+                    whileTap={{ scale: 0.97 }}
+                    onClick={() => handlePlayerAnswer(idx)}
+                    disabled={playerAnswered}
+                    className={cn(
+                      'p-3 rounded-xl border-2 text-center transition-all font-medium text-sm',
+                      !playerAnswered && 'border-border hover:border-blue-400 bg-card',
+                      playerAnswered && isCorrectOption && 'border-green-500 bg-green-500/10',
+                      playerAnswered && isSelected && !isCorrectOption && 'border-red-500 bg-red-500/10',
+                      playerAnswered && !isSelected && !isCorrectOption && 'border-border bg-card opacity-50'
+                    )}
+                  >
+                    {option}
+                  </motion.button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="rounded-xl border-2 border-purple-500/40 bg-card p-3 space-y-2">
+            <p className="text-sm font-semibold text-purple-600">Player 2</p>
+            <div className="grid grid-cols-1 gap-2">
+              {currentQuestion.options.map((option, idx) => {
+                const isSelected = player2SelectedAnswer === idx;
+                const isCorrectOption = idx === currentQuestion.correctIndex;
+
+                return (
+                  <motion.button
+                    key={`p2-${idx}`}
+                    whileTap={{ scale: 0.97 }}
+                    onClick={() => handlePlayerAnswer(idx, true)}
+                    disabled={player2Answered}
+                    className={cn(
+                      'p-3 rounded-xl border-2 text-center transition-all font-medium text-sm',
+                      !player2Answered && 'border-border hover:border-purple-400 bg-card',
+                      player2Answered && isCorrectOption && 'border-green-500 bg-green-500/10',
+                      player2Answered && isSelected && !isCorrectOption && 'border-red-500 bg-red-500/10',
+                      player2Answered && !isSelected && !isCorrectOption && 'border-border bg-card opacity-50'
+                    )}
+                  >
+                    {option}
+                  </motion.button>
+                );
+              })}
+            </div>
+          </div>
         </div>
       ) : (
-        <>
-          <div className="rounded-xl border-2 border-border bg-card p-6 text-center">
-            <p className="text-xs text-muted-foreground mb-1 uppercase tracking-wider">Translate from Polish</p>
-            <p className="text-2xl font-bold">{currentQuestion.prompt}</p>
-          </div>
+        <div className="grid grid-cols-2 gap-2">
+          {currentQuestion.options.map((option, idx) => {
+            const isSelected = selectedAnswer === idx;
+            const isCorrectOption = idx === currentQuestion.correctIndex;
 
-          <div className="grid grid-cols-2 gap-2">
-            {currentQuestion.options.map((option, idx) => {
-              const isSelected = selectedAnswer === idx;
-              const isCorrectOption = idx === currentQuestion.correctIndex;
-
-              return (
-                <motion.button
-                  key={idx}
-                  whileTap={{ scale: 0.97 }}
-                  onClick={() => handlePlayerAnswer(idx)}
-                  disabled={isAnswered}
-                  className={cn(
-                    'p-3 rounded-xl border-2 text-center transition-all font-medium text-sm',
-                    !isAnswered && 'border-border hover:border-primary/50 bg-card',
-                    isAnswered && isCorrectOption && 'border-green-500 bg-green-500/10',
-                    isAnswered && isSelected && !isCorrectOption && 'border-red-500 bg-red-500/10',
-                    isAnswered && !isSelected && !isCorrectOption && 'border-border bg-card opacity-50'
-                  )}
-                >
-                  {option}
-                </motion.button>
-              );
-            })}
-          </div>
-        </>
-      )}
-
-      {showBotAnswer && (
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-center text-xs text-muted-foreground">
-          {opponentType === 'bot' ? <Bot className="h-3 w-3 inline mr-1" /> : <Users className="h-3 w-3 inline mr-1" />}
-          {opponentType === 'bot' ? 'Bot answered' : 'Opponent answered'}
-        </motion.div>
+            return (
+              <motion.button
+                key={idx}
+                whileTap={{ scale: 0.97 }}
+                onClick={() => handlePlayerAnswer(idx)}
+                disabled={isAnswered}
+                className={cn(
+                  'p-3 rounded-xl border-2 text-center transition-all font-medium text-sm',
+                  !isAnswered && 'border-border hover:border-primary/50 bg-card',
+                  isAnswered && isCorrectOption && 'border-green-500 bg-green-500/10',
+                  isAnswered && isSelected && !isCorrectOption && 'border-red-500 bg-red-500/10',
+                  isAnswered && !isSelected && !isCorrectOption && 'border-border bg-card opacity-50'
+                )}
+              >
+                {option}
+              </motion.button>
+            );
+          })}
+        </div>
       )}
     </div>
   );

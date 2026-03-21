@@ -121,7 +121,8 @@ const BOT_SPEED_RANGE: Record<BotDifficulty, [number, number]> = {
 export function getBotAnswer(
   correctIndex: number,
   optionCount: number,
-  difficulty: BotDifficulty
+  difficulty: BotDifficulty,
+  maxDelayMs?: number
 ): { answerIndex: number; delayMs: number } {
   const accuracy = BOT_ACCURACY[difficulty];
   const [minSpeed, maxSpeed] = BOT_SPEED_RANGE[difficulty];
@@ -136,7 +137,10 @@ export function getBotAnswer(
     } while (answerIndex === correctIndex);
   }
 
-  const delayMs = minSpeed + Math.random() * (maxSpeed - minSpeed);
+  const cap = maxDelayMs ?? Infinity;
+  const effectiveMax = Math.min(maxSpeed, cap);
+  const effectiveMin = Math.min(minSpeed, effectiveMax);
+  const delayMs = effectiveMin + Math.random() * (effectiveMax - effectiveMin);
 
   return { answerIndex, delayMs };
 }

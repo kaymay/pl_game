@@ -29,6 +29,11 @@ export interface BattleEndPayload {
   total: number;
 }
 
+export interface NextQuestionPayload {
+  questionIndex: number;
+  timestamp: number;
+}
+
 export function isSupabaseConfigured(): boolean {
   return Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
 }
@@ -204,6 +209,31 @@ export function onBattleEnd(
 
   channel.on('broadcast', { event: 'battle-end' }, ({ payload }) => {
     callback(payload as BattleEndPayload);
+  });
+
+  return () => undefined;
+}
+
+export async function broadcastNextQuestion(
+  channel: RealtimeChannel,
+  payload: NextQuestionPayload
+): Promise<void> {
+  assertSupabaseConfigured();
+  await channel.send({
+    type: 'broadcast',
+    event: 'next-question',
+    payload,
+  });
+}
+
+export function onNextQuestion(
+  channel: RealtimeChannel,
+  callback: (payload: NextQuestionPayload) => void
+): () => void {
+  if (!isSupabaseConfigured()) return () => undefined;
+
+  channel.on('broadcast', { event: 'next-question' }, ({ payload }) => {
+    callback(payload as NextQuestionPayload);
   });
 
   return () => undefined;
