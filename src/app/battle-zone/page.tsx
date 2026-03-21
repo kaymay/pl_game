@@ -51,7 +51,7 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 
-const QUESTION_TIME = 3;
+const QUESTION_TIME = 5;
 const TOTAL_QUESTIONS = 20;
 const BATTLE_DURATION = QUESTION_TIME * TOTAL_QUESTIONS;
 const CEFR_LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -410,7 +410,7 @@ export default function BattleZonePage() {
     if (phase !== 'active' || !questions[currentQIndex] || opponentType !== 'bot') return;
 
     const q = questions[currentQIndex];
-    const { answerIndex, delayMs } = getBotAnswer(q.correctIndex, q.options.length, botDifficulty, 2800);
+    const { answerIndex, delayMs } = getBotAnswer(q.correctIndex, q.options.length, botDifficulty, 4800);
 
     botTimerRef.current = setTimeout(() => {
       const correct = answerIndex === q.correctIndex;
