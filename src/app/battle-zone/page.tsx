@@ -51,7 +51,7 @@ import { toast } from 'sonner';
 const BATTLE_DURATION = 60;
 const CEFR_LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-type BattlePhase = 'setup' | 'countdown' | 'active' | 'finished';
+type BattlePhase = 'setup' | 'countdown' | 'active' | 'syncing' | 'finished';
 
 export default function BattleZonePage() {
   const { filter } = useGameStore();
@@ -105,6 +105,7 @@ export default function BattleZonePage() {
   const joinUnsubRef = useRef<(() => void) | null>(null);
   const startUnsubRef = useRef<(() => void) | null>(null);
   const endUnsubRef = useRef<(() => void) | null>(null);
+  const opponentEndReceivedRef = useRef(false);
 
   const allWords = useMemo(() => {
     const cefrFilter = {
@@ -147,6 +148,7 @@ export default function BattleZonePage() {
     setWordAttempts([]);
     setLocalTurn('player1');
     setShowPassScreen(false);
+    opponentEndReceivedRef.current = false;
     setPhase('countdown');
   }, []);
 
@@ -233,9 +235,13 @@ export default function BattleZonePage() {
 
       endUnsubRef.current = onBattleEnd(channel, ({ playerId: endPlayerId, correct, total }) => {
         if (endPlayerId === playerId) return;
+        opponentEndReceivedRef.current = true;
         setBotCorrect(correct);
         setBotTotal(total);
         setBotScore(correct);
+        if (phaseRef.current === 'syncing') {
+          setPhase('finished');
+        }
       });
     },
     [generateBattleQuestions, initializeBattle, playerId, selectedCefr]
@@ -319,7 +325,7 @@ export default function BattleZonePage() {
       setTimeRemaining((t) => {
         if (t <= 1) {
           if (timerRef.current) clearInterval(timerRef.current);
-          setPhase('finished');
+          setPhase('syncing');
           return 0;
         }
         return t - 1;
@@ -379,7 +385,7 @@ export default function BattleZonePage() {
         setCurrentQIndex((i) => {
           const next = i + 1;
           if (next >= questions.length) {
-            setPhase('finished');
+            setPhase('syncing');
             if (timerRef.current) clearInterval(timerRef.current);
           }
           return next;
@@ -421,7 +427,7 @@ export default function BattleZonePage() {
       setCurrentQIndex((i) => {
         const next = i + 1;
         if (next >= questions.length) {
-          setPhase('finished');
+          setPhase('syncing');
           if (timerRef.current) clearInterval(timerRef.current);
         }
         return next;
@@ -443,7 +449,7 @@ export default function BattleZonePage() {
   }, [resetRealtimeState]);
 
   useEffect(() => {
-    if (phase !== 'finished' || sessionPersisted || playerTotal === 0) return;
+    if (phase !== 'syncing') return;
 
     if (opponentType === 'player' && multiplayerMode === 'online' && channelRef.current) {
       void broadcastBattleEnd(channelRef.current, {
@@ -451,7 +457,23 @@ export default function BattleZonePage() {
         correct: playerCorrect,
         total: playerTotal,
       });
+
+      if (opponentEndReceivedRef.current) {
+        setPhase('finished');
+        return;
+      }
+
+      const timeout = setTimeout(() => {
+        setPhase('finished');
+      }, 3000);
+      return () => clearTimeout(timeout);
     }
+
+    setPhase('finished');
+  }, [phase, opponentType, multiplayerMode, playerId, playerCorrect, playerTotal]);
+
+  useEffect(() => {
+    if (phase !== 'finished' || sessionPersisted || playerTotal === 0) return;
 
     const streakData = updateStreak();
     const totalXP = calculateXP(playerCorrect, playerTotal, streakData.currentStreak, 'battle-zone');
@@ -800,7 +822,7 @@ export default function BattleZonePage() {
   }
 
   if (!currentQuestion) {
-    setPhase('finished');
+    setPhase('syncing');
     return null;
   }
 
