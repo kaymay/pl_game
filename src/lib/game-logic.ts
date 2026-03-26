@@ -40,16 +40,37 @@ export function generateMultipleChoiceQuestion(
   direction: 'pl-to-en' | 'en-to-pl',
   usedIds: Set<string>
 ): MultipleChoiceQuestion {
-  const sameLevel = allWords.filter(
-    (w) => w.cefrLevel === targetWord.cefrLevel && w.id !== targetWord.id && w.category === targetWord.category
-  );
-
-  const fallback = allWords.filter((w) => w.id !== targetWord.id);
-  const distractorPool = sameLevel.length >= 3 ? sameLevel : fallback;
-  const distractors = pickRandomSubset(distractorPool, 3, usedIds);
-
   const isPLtoEN = direction === 'pl-to-en';
   const correctAnswer = isPLtoEN ? targetWord.english : targetWord.polish;
+  const answerKey = correctAnswer.toLowerCase().trim();
+
+  const sameLevel = allWords.filter(
+    (w) =>
+      w.cefrLevel === targetWord.cefrLevel &&
+      w.id !== targetWord.id &&
+      w.category === targetWord.category &&
+      (isPLtoEN ? w.english : w.polish).toLowerCase().trim() !== answerKey
+  );
+
+  const fallback = allWords.filter(
+    (w) =>
+      w.id !== targetWord.id &&
+      (isPLtoEN ? w.english : w.polish).toLowerCase().trim() !== answerKey
+  );
+  const distractorPool = sameLevel.length >= 3 ? sameLevel : fallback;
+
+  const shuffled = shuffleArray(distractorPool);
+  const distractors: Word[] = [];
+  const usedTexts = new Set<string>();
+  for (const word of shuffled) {
+    if (distractors.length >= 3) break;
+    const text = (isPLtoEN ? word.english : word.polish).toLowerCase().trim();
+    if (!usedTexts.has(text)) {
+      usedTexts.add(text);
+      distractors.push(word);
+    }
+  }
+
   const options = shuffleArray([
     correctAnswer,
     ...distractors.map((d) => (isPLtoEN ? d.english : d.polish)),
@@ -74,15 +95,35 @@ export function generateVerbAspectQuestion(
   direction: 'niedokonany-to-dokonany' | 'dokonany-to-niedokonany',
   usedIds: Set<string>
 ): VerbAspectQuestion {
-  const sameLevel = allPairs.filter(
-    (p) => p.cefrLevel === targetPair.cefrLevel && p.id !== targetPair.id
-  );
-  const fallback = allPairs.filter((p) => p.id !== targetPair.id);
-  const distractorPool = sameLevel.length >= 3 ? sameLevel : fallback;
-  const distractors = pickRandomSubset(distractorPool, 3, usedIds);
-
   const askingNiedokonany = direction === 'niedokonany-to-dokonany';
   const correctAnswer = askingNiedokonany ? targetPair.dokonany : targetPair.niedokonany;
+  const answerKey = correctAnswer.toLowerCase().trim();
+
+  const sameLevel = allPairs.filter(
+    (p) =>
+      p.cefrLevel === targetPair.cefrLevel &&
+      p.id !== targetPair.id &&
+      (askingNiedokonany ? p.dokonany : p.niedokonany).toLowerCase().trim() !== answerKey
+  );
+  const fallback = allPairs.filter(
+    (p) =>
+      p.id !== targetPair.id &&
+      (askingNiedokonany ? p.dokonany : p.niedokonany).toLowerCase().trim() !== answerKey
+  );
+  const distractorPool = sameLevel.length >= 3 ? sameLevel : fallback;
+
+  const shuffled = shuffleArray(distractorPool);
+  const distractors: VerbPair[] = [];
+  const usedTexts = new Set<string>();
+  for (const pair of shuffled) {
+    if (distractors.length >= 3) break;
+    const text = (askingNiedokonany ? pair.dokonany : pair.niedokonany).toLowerCase().trim();
+    if (!usedTexts.has(text)) {
+      usedTexts.add(text);
+      distractors.push(pair);
+    }
+  }
+
   const options = shuffleArray([
     correctAnswer,
     ...distractors.map((d) => (askingNiedokonany ? d.dokonany : d.niedokonany)),
