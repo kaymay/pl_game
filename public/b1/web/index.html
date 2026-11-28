@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polish B1 lesson player</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to lesson</a>
+<header class="top">
+  <div class="brand"><span class="bars" aria-hidden="true"></span><h1>Polish B1 lesson player</h1></div>
+  <nav class="shortcuts" aria-label="Guides">
+    <a href="../README.md">Study plan</a>
+    <a href="../04_egzamin/README.md">Exam samples guide</a>
+    <a href="/battle-zone"><strong>Battle Zone</strong></a>
+    <a href="/games">Games</a>
+  </nav>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Lesson navigation">
+    <label for="group-select">Show</label>
+    <select id="group-select"></select>
+    <div class="quick" id="quick" role="group" aria-label="Priority shortcuts"></div>
+    <ul id="lesson-list" class="lessons"></ul>
+  </aside>
+  <main id="main" tabindex="-1">
+    <div id="missing" hidden></div>
+    <div id="app" hidden>
+      <div class="lesson-head">
+        <p class="crumb" id="crumb"></p>
+        <h2 id="lesson-title" lang="pl"></h2>
+        <p class="meta" id="lesson-meta"></p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Lesson sections" id="tabs"></div>
+      <section id="panel" role="tabpanel" tabindex="0"></section>
+    </div>
+  </main>
+</div>
+<p id="status" class="sr" role="status" aria-live="polite"></p>
+<footer class="foot">Your B1 study progress stays in this browser.</footer>
+<script src="lesson-data.js"></script>
+<script src="vocab-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

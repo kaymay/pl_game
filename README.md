@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PolishArena — B1 lessons and multiplayer games
 
-## Getting Started
+The home page opens the B1 lesson player. It includes 62 units, listening audio in two tempos, flashcards, practice questions and Polish-to-English vocabulary games. Use **Battle Zone** in the header to play against another player, or **Games** to open the original PolishArena game launcher.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open <http://localhost:3000>. For a production build, run `npm run build` and `npm start`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Route | What to use it for |
+|---|---|
+| `/` | B1 lesson player and six-month study plan |
+| `/games` | Original Arena games: flashcards, multiple choice, typing, diacritics, sentences and Battle Zone |
+| `/battle-zone` | Timed battles against the computer or another player |
+| `/dashboard` | Arena learning progress |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The B1 lessons do not need an account or a separate lesson server. Their audio and game data are served from `public/b1/`. B1 progress and custom words remain in browser storage for the address where you study; moving from a different host or port does not transfer that progress.
 
-## Learn More
+## Multiplayer
 
-To learn more about Next.js, take a look at the following resources:
+Battle Zone uses the existing Supabase setup. Provide `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in your local environment or deployment settings for online room creation and joining. Without that configuration, **vs Player** offers local two-player play. Do not commit credentials or local environment files.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The imported study material includes original handouts, answer keys, transcripts and generated audio. It does not include textbook PDFs or copies of official exam PDFs. The study guide uses textbook page references, and the exam guide links to the official files.

@@ -16,9 +16,13 @@ import {
   Sparkles,
   MessageSquare,
   LogOut,
+  GraduationCap,
 } from 'lucide-react';
 
+const B1_ITEM = { href: '/b1/web/index.html', label: 'B1 Lessons', icon: GraduationCap } as const;
+
 const NAV_ITEMS = [
+  { href: '/games', label: 'Games', icon: Target },
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/flashcards', label: 'Flashcards', icon: BookOpen },
   { href: '/multiple-choice', label: 'Multiple Choice', icon: Target },
@@ -28,6 +32,9 @@ const NAV_ITEMS = [
   { href: '/battle-zone', label: 'Battle Zone', icon: Swords },
   { href: '/leaderboard', label: 'Leaderboard', icon: Trophy },
 ] as const;
+
+const MOBILE_HREFS = ['/games', '/flashcards', '/battle-zone', '/dashboard', '/leaderboard'];
+const MOBILE_ITEMS = MOBILE_HREFS.map((h) => NAV_ITEMS.find((i) => i.href === h)!);
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -55,6 +62,13 @@ export function Sidebar() {
       </div>
 
       <nav className="flex-1 px-3 py-4 space-y-1">
+        <a
+          href={B1_ITEM.href}
+          className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent transition-colors"
+        >
+          <B1_ITEM.icon className="h-5 w-5 shrink-0" />
+          {B1_ITEM.label}
+        </a>
         {NAV_ITEMS.map((item) => {
           const isActive = pathname.startsWith(item.href);
           return (
@@ -125,7 +139,14 @@ export function MobileNav() {
   return (
     <nav className="md:hidden fixed bottom-0 inset-x-0 bg-card border-t border-border z-50">
       <div className="flex justify-around py-2">
-        {NAV_ITEMS.slice(0, 7).map((item) => {
+        <a
+          href={B1_ITEM.href}
+          className="flex flex-col items-center gap-0.5 px-2 py-1 text-xs font-medium text-muted-foreground transition-colors"
+        >
+          <B1_ITEM.icon className="h-5 w-5" />
+          <span className="truncate max-w-[60px]">B1</span>
+        </a>
+        {MOBILE_ITEMS.map((item) => {
           const isActive = pathname.startsWith(item.href);
           return (
             <Link

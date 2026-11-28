@@ -20,6 +20,9 @@
 # production
 /build
 
+# Textbook and exam PDFs are not published with the B1 study pack.
+/public/b1/**/*.pdf
+
 # misc
 .DS_Store
 *.pem
