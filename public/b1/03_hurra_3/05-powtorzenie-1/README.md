@@ -1,17 +1,11 @@
 # 05. Powtórzenie 1
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 54; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **54–59**.
-- Początek numeracji drukowanej: **52**.
 - Zweryfikowana powtórka: Powtórzenie materiału z jednostek 1–4.
 - Cel ćwiczeń: Połącz opis warunków z porównaniem i informacją o czasie.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

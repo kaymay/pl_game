@@ -1,17 +1,11 @@
 # 09. Robimy zakupy.
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 78; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **78–85**.
-- Początek numeracji drukowanej: **76**.
 - Zweryfikowana powtórka: Zakupy, ubrania, dopełniacz liczby mnogiej przy ilości, zaimki w celowniku.
 - Cel ćwiczeń: Ćwicz ilości i zmianę *podoba mi się / podobają mi się*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

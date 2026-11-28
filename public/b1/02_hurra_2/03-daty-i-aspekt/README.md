@@ -1,17 +1,11 @@
 # 03. To już historia…
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 24; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **24–31**.
-- Początek numeracji drukowanej: **22**.
 - Zweryfikowana powtórka: Daty, biografia i opowiadanie; powtórzenie czasu przeszłego dokonanego i niedokonanego.
 - Cel ćwiczeń: Zestaw czynność w toku z wydarzeniem, które przerywa lub zamyka etap.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

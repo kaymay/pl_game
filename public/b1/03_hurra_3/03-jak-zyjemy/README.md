@@ -1,17 +1,11 @@
 # 03. Jak żyjemy?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 36; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **36–43**.
-- Początek numeracji drukowanej: **34**.
 - Zweryfikowana powtórka: Warunki pracy i życia, wyrażanie zadowolenia, składnia liczebników.
 - Cel ćwiczeń: Porównaj *dwie osoby pracują* z *pięć osób pracuje* i analogicznie rozróżnij grupy męskoosobowe.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

@@ -1,14 +1,14 @@
 # Polish state B1: six-month self-study plan
 
-**[Open the browser lessons](web/index.html)** for flashcards, practice questions and audio at `/b1/web/index.html`. This public study pack contains original exercises, generated audio and vocabulary, not textbook PDFs. Official exam links need internet access.
+**[Open the browser lessons](web/index.html)** for flashcards, practice questions and audio at `/b1/web/index.html`. This public study pack contains original exercises, generated audio and vocabulary. Official exam links need internet access.
 
-**Start with the [placement check](00_start/README.md). Your priority skills are cases, past tense, and plural agreement.** Practise all three every week, even when the textbook moves to a different topic. The plan assumes you’re already familiar with early Book 1 and can give Polish roughly 7–9 hours a week. If the placement check shows gaps there, take the extra time rather than skipping the foundation.
+**Start with the [placement check](00_start/README.md). Your priority skills are cases, past tense, and plural agreement.** Practise all three every week, even when the lessons move to a different topic. The plan assumes you’re already familiar with early Book 1 and can give Polish roughly 7–9 hours a week. If the placement check shows gaps there, take the extra time rather than skipping the foundation.
 
 ## Use the browser version
 
 - Pick a book and a unit, or open **Priority drills** for cases, past tense or plurals. Use **Flashcards** to recall the answer before revealing it, then mark the cards you want to review. In **Practice**, type your answer, compare it with the key and mark it correct or for retry. A different wording can still be right. Progress stays in this browser; use the same address each time to keep it.
 - In **Game**, use **Word list** to study Polish words and their English meanings, then switch to **Play** to translate from Polish to English in sets of 10. Type one meaning, or reveal it and mark the word **Known** or **Retry later**. **Add my word** saves an extra word or phrase to the current unit only. Game marks and added words stay in this browser.
-- The prebuilt decks cover **all 62 numbered browser units**: every distinct Polish word form in the unit text, including the examples, transcript, prompts and answers. Forms can share a dictionary headword, so *szłam* and *szedł* appear under *iść*. The referenced textbook pages are not included in the automatic decks. Use **Add my word** for anything extra, including words from the textbooks, priority drills or checkpoints.
+- The prebuilt decks cover **all 62 numbered browser units**: every distinct Polish word form in the unit text, including the examples, transcript, prompts and answers. Forms can share a dictionary headword, so *szłam* and *szedł* appear under *iść*. Use **Add my word** for anything extra, including words from priority drills or checkpoints.
 - Use a normal-tempo recording for your first attempt. In the browser, the player loads the entire clip before showing Play; wait for **Normal speed ready** or **Slow speed ready**. Playback continues while you check answers or move between listening questions in the same lesson. Change the speed or leave the listening exercise to stop it. Open the transcript in the Lesson tab only when you want help.
 
 ## Study folders
@@ -22,13 +22,13 @@
 | [Adult B1 exam practice](04_egzamin/README.md) | Week 22 checkpoint, three official sample papers and keys, official listening links, oral tasks and mock-test instructions. |
 | [Tracker](TRACKER.md) | Weekly progress, recurring errors and scores per exam module. |
 
-Each of the **62 textbook unit folders** gives the relevant viewer and printed page references for a legally obtained textbook. The unit review notes summarize the textbook focus; the exercises and recordings are original. **PDF** ranges use the viewer’s page number (counting from 1); printed page numbers are also given. Book 1 and 2 have an older layout; Book 3 is the *Nowa Edycja*. Do not substitute page or track numbers from a different edition. Textbooks and workbooks are not deployed.
+Each of the **62 numbered unit folders** contains original review notes, examples, exercises and generated recordings.
 
 ## Weekly schedule
 
 This compresses your longer roadmap: Book 1 is mostly review, Book 2 and 3 should be studied selectively, and exam practice starts in Week 1 rather than after finishing all three books. A range like `1–3` includes all units in that range.
 
-| Week | Pages to study by book and unit | What to produce without a chart |
+| Week | Units to study by book | What to produce without a chart |
 |---:|---|---|
 | 1 | Book 1: 0–5 + placement | Introduce yourself; contrast nominative, accusative and instrumental. |
 | 2 | Book 1: 6–10 | Invite someone, decline with a reason; report yesterday using *szłam/szedłem* and *jadłam/jadłem*. |
@@ -60,7 +60,7 @@ This compresses your longer roadmap: Book 1 is mostly review, Book 2 and 3 shoul
 ### Weekly rhythm and checkpoints
 
 - **Start weak-point practice before the book:** 15 minutes on four days: cases → past → plurals → mixed retry. Use the [priority drills](05_trening/README.md) to start and then substitute new nouns, verbs and people. Write a corrected example two days and a week after each mistake.
-- **A unit session:** read a short textbook passage, try the Polish recording twice (see below), complete the form changes, and do the writing or speaking task. Alternate writing and speaking across units so you practise both every week. Record one full answer and check the forms you actually used, not just the ones you intended to use.
+- **A unit session:** review the lesson’s original examples, try the Polish recording twice (see below), complete the form changes, and do the writing or speaking task. Alternate writing and speaking across units so you practise both every week. Record one full answer and check the forms you actually used, not just the ones you intended to use.
 - **End of Week 4:** without notes, give one example context for each of the seven cases and retell yesterday using at least five past forms. Reread Book 1 Units 8, 10, 12, 14 and 16 if you still need a chart.
 - **End of Week 12:** use the three priority drills with *new examples*, not the ones you memorized. Aim for 8/10 per skill. Errors in *komu?*, aspect or *-li/-ły* get dedicated 15-minute slots in Weeks 13–16.
 - **Weeks 22–26:** track listening, reading, grammar, writing and speaking separately. The [exam folder](04_egzamin/README.md) explains the official pass rule, a practice buffer, and four or five tutor sessions to use for feedback.
@@ -69,14 +69,12 @@ This compresses your longer roadmap: Book 1 is mostly review, Book 2 and 3 shoul
 
 Starting **27 November 2026** takes you to **27 May 2027**. The [official 2027 calendar](https://certyfikatpolski.pl/terminy-sesji-egzaminacyjnych-w-2027-roku/) lists adult B1 on **6–7 March**, **24–25 April**, and **12–13 June 2027**. Check your preferred centre early for its own registration opening, deadlines and availability; the national schedule does not reserve a place.
 
-- **April 24–25 is the last published session before May 27.** It falls in Week 22 of this schedule, so it requires front-loading mocks rather than waiting until Week 23. If you already have solid A2, try the 2017 paper around Week 17, repair weak modules in Weeks 18–19, and take the 2020 paper plus a tutor-led oral mock by Week 20. Prioritize a passing margin in every skill over completing every optional textbook exercise. March is earlier still; it isn’t the default target for this six-month plan.
+- **April 24–25 is the last published session before May 27.** It falls in Week 22 of this schedule, so it requires front-loading mocks rather than waiting until Week 23. If you already have solid A2, try the 2017 paper around Week 17, repair weak modules in Weeks 18–19, and take the 2020 paper plus a tutor-led oral mock by Week 20. Prioritize a passing margin in every skill over completing every optional exercise. March is earlier still; it isn’t the default target for this six-month plan.
 - **June 12–13 is the backup if you want the full runway.** Finish the 26-week plan, then spend the extra time on the weakest one or two modules and fresh speaking/writing prompts. June is slightly beyond six months, not within the original deadline.
 
 ## Audio: play it now, then compare with real exam voices
 
 Open `audio.mp3` inside any unit. On the first play, listen for the situation; on the second, answer the questions. Use `audio-wolno.mp3` if needed. Then open `klucz.md` and `transkrypcja.txt`, listen again and repeat one or two sentences aloud. The practice tracks were generated offline using [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) and the [Polish Justyna voice](https://huggingface.co/WitoldG/polish_piper_models), then encoded as MP3s with FFmpeg. Slow tracks use the same recording at 80% speed without lowering the pitch. These are synthetic practice tracks, not the publisher’s recordings. Use the linked official recordings for real voices, exam pacing and full-length mocks.
-
-For **original Hurra audio**, match the exact edition. For Books 1 and 2, use matching publisher audio you legally own or ask Prolog about the older edition. For Book 3, consult the publisher’s audio instructions on viewer page 211 in your legally obtained textbook and [Prolog’s download page](https://prologpublishing.com/download). Publisher recordings and access codes are not included here.
 
 
 ## Vocabulary attribution

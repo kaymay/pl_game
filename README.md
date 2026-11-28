@@ -24,4 +24,4 @@ The B1 lessons do not need an account or a separate lesson server. Their audio a
 
 Battle Zone uses the existing Supabase setup. Provide `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in your local environment or deployment settings for online room creation and joining. Without that configuration, **vs Player** offers local two-player play. Do not commit credentials or local environment files.
 
-The imported study material includes original handouts, answer keys, transcripts and generated audio. It does not include textbook PDFs or copies of official exam PDFs. The study guide uses textbook page references, and the exam guide links to the official files.
+The study material includes original handouts, answer keys, transcripts and generated audio. It does not include textbook PDFs or links to them. The exam guide links directly to the official sample files instead of hosting copies.

@@ -1,17 +1,11 @@
 # 17. Przejdźmy do rzeczy!
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 160; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **160–169**.
-- Początek numeracji drukowanej: **158**.
 - Zweryfikowana powtórka: Namawianie, opis przedmiotu, zaimki zwrotne i tryb rozkazujący.
 - Cel ćwiczeń: Wskaż osobę wykonującą czynność: *kupiła sobie*, ale *pomyślała o sobie*; użyj *-my* w propozycji.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

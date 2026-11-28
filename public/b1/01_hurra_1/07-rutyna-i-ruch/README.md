@@ -1,17 +1,11 @@
 # 07. Zwykle nic nie robię.
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 60; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **60–67**.
-- Początek numeracji drukowanej: **58**.
 - Zweryfikowana powtórka: Rutyna, godziny, podstawowe czasowniki ruchu *iść/chodzić, jechać/jeździć*.
 - Cel ćwiczeń: Odróżnij czynność w drodze teraz od tego, co robisz zwykle.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

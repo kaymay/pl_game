@@ -1,17 +1,11 @@
 # 15. Powtarzamy!!! 3
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 128; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **128–133**.
-- Początek numeracji drukowanej: **126**.
 - Zweryfikowana powtórka: Powtórzenie jednostek 11–14: technika, zdrowie, podróże i instrukcje.
 - Cel ćwiczeń: W jednej historii użyj polecenia, aspektu i formy po przyimku.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

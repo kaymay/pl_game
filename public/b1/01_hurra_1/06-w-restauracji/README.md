@@ -1,17 +1,11 @@
 # 06. Proszę rachunek.
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 52; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **52–59**.
-- Początek numeracji drukowanej: **50**.
 - Zweryfikowana powtórka: Zamawianie, ceny, *jeść/pić* i przyimek *z + narzędnik* w nazwach dań.
 - Cel ćwiczeń: Zamów jedzenie pełnym zwrotem, powtórz cenę i poprawnie nazwij dodatek.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

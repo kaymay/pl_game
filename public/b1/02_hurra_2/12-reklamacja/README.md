@@ -1,17 +1,11 @@
 # 12. Technika i wynalazki
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 98; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **98–107**.
-- Początek numeracji drukowanej: **96**.
 - Zweryfikowana powtórka: Skarga i reklamacja; imiesłów bierny i strona bierna.
 - Cel ćwiczeń: W reklamacji podaj fakt (*produkt został dostarczony*) i konkretne żądanie.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

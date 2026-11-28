@@ -1,17 +1,11 @@
 # 10. Powtórzenie 2
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 100; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **100–105**.
-- Początek numeracji drukowanej: **98**.
 - Zweryfikowana powtórka: Powtórzenie jednostek 6–9, w tym zadania w formacie egzaminacyjnym.
 - Cel ćwiczeń: Ćwicz formalną prośbę, hipotetyczny plan i czas przyszły w jednej sytuacji.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

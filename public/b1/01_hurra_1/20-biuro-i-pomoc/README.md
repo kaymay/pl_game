@@ -1,17 +1,11 @@
 # 20. To jest moja wizytówka.
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 154; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **154–159**.
-- Początek numeracji drukowanej: **152**.
 - Zweryfikowana powtórka: Sprawy biurowe, krótka wypowiedź oficjalna, prośba o pomoc i zapożyczenia.
 - Cel ćwiczeń: Zgłoś problem i poproś o konkretną czynność, stosując odpowiedni rejestr.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

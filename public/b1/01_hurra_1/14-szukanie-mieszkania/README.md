@@ -1,17 +1,11 @@
 # 14. Szukam mieszkania.
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 118; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **118–123**.
-- Początek numeracji drukowanej: **116**.
 - Zweryfikowana powtórka: Wynajem i wyposażenie; przypadki po przyimkach miejsca oraz mianownik niemęskoosobowy liczby mnogiej.
 - Cel ćwiczeń: Ćwicz *szukać + dopełniacz*, *obok + dopełniacz* oraz *między + narzędnik*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

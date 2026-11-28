@@ -1,17 +1,11 @@
 # 02. Mam pytanie. Co to jest?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 18; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **18–25**.
-- Początek numeracji drukowanej: **16**.
 - Zweryfikowana powtórka: Pytania o osoby i rzeczy, opis cech, mianownik liczby pojedynczej, *mówić po polsku / znać język polski*.
 - Cel ćwiczeń: Dobierz przymiotnik do rzeczownika i nie myl pytań *kto?* i *co?*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

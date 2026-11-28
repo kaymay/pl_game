@@ -1,17 +1,11 @@
 # 18. Kultura
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 170; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **170–181**.
-- Początek numeracji drukowanej: **168**.
 - Zweryfikowana powtórka: Książka, film i inne wydarzenia; opinia, relacja, miejscownik w wyrażeniach przyimkowych.
 - Cel ćwiczeń: Użyj miejscownika w *o filmie, w galerii, po spektaklu*, a w recenzji podaj uzasadnienie.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

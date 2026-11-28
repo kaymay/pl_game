@@ -1,17 +1,11 @@
 # 20. Powtórzenie końcowe
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 190; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **190–195**.
-- Początek numeracji drukowanej: **188**.
-- Zweryfikowana powtórka: Powtórzenie oraz zadania przygotowujące do egzaminu; transkrypcje książkowe zaczynają się dalej, na stronie PDF 196.
+- Zweryfikowana powtórka: Powtórzenie oraz zadania przygotowujące do egzaminu.
 - Cel ćwiczeń: Połącz aspekt, kontrast, zgodę orzeczenia i wypowiedź ustną; rozwiązuj pod presją czasu.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

@@ -1,17 +1,11 @@
 # 17. Internet
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 144; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **144–153**.
-- Początek numeracji drukowanej: **142**.
 - Zweryfikowana powtórka: Funkcje internetu; zdania celowe z *żeby*, zdania przydawkowe z *który*, rzeczowniki odczasownikowe.
 - Cel ćwiczeń: Oddziel cel działania (*żeby*) od opisu rzeczy (*który*).
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

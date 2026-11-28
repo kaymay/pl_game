@@ -1,17 +1,11 @@
 # 12. Gdzie jesteś?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 102; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **102–109**.
-- Początek numeracji drukowanej: **100**.
 - Zweryfikowana powtórka: Lokalizacja i pytanie o drogę; miejscownik przy *w, na, przy, po, o*.
 - Cel ćwiczeń: Ćwicz miejscownik przymiotników i rzeczowników w odpowiedzi na *gdzie?* lub *o czym?*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

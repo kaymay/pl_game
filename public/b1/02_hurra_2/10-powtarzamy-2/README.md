@@ -1,17 +1,11 @@
 # 10. Powtarzamy!!! 2
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 82; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **82–87**.
-- Początek numeracji drukowanej: **80**.
 - Zweryfikowana powtórka: Powtórzenie jednostek 6–9: porównania, lokalizacja i relacje.
 - Cel ćwiczeń: Połącz miejscownik mnogi z celownikiem i poradą warunkową.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

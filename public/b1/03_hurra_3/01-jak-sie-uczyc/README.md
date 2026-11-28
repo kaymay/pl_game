@@ -1,17 +1,11 @@
 # 01. Mam to na końcu języka
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 14; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **14–25**.
-- Początek numeracji drukowanej: **12**.
 - Zweryfikowana powtórka: Nauka języków, określanie sposobu, udzielanie rad, *jak? / jaki?*.
 - Cel ćwiczeń: Użyj przysłówka po pytaniu *jak?*, a przymiotnika przy rzeczowniku.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

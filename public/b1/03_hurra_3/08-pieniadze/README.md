@@ -1,17 +1,11 @@
 # 08. Pieniądze szczęścia nie dają…
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 80; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **80–89**.
-- Początek numeracji drukowanej: **78**.
 - Zweryfikowana powtórka: Wydatki, oszczędzanie, pewność i niepewność; odmiana *pieniądz* i *miesiąc*.
 - Cel ćwiczeń: Rozróżnij *nie mam pieniędzy*, *o pieniądzach*, *za dwa miesiące* i *od dwóch miesięcy*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

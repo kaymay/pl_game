@@ -1,17 +1,11 @@
 # 13. Jadę na urlop!
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 110; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **110–117**.
-- Początek numeracji drukowanej: **108**.
 - Zweryfikowana powtórka: Podróże i pytanie o informacje; przypadki po *do, u, na, nad, w*.
 - Cel ćwiczeń: Porównaj kierunek z miejscem: *do Gdyni / w Gdyni*, *nad morze / nad morzem*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

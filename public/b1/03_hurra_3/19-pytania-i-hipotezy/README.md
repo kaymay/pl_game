@@ -1,17 +1,11 @@
 # 19. W co wierzymy?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 182; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **182–189**.
-- Początek numeracji drukowanej: **180**.
 - Zweryfikowana powtórka: Formułowanie pytań i hipotez, *jaki / który / czyj* oraz tryb przypuszczający.
 - Cel ćwiczeń: Pytaj neutralnie o tradycje; przez *który* wybieraj, przez *jaki* pytaj o cechę.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

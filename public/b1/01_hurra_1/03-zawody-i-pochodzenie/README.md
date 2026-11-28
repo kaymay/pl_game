@@ -1,17 +1,11 @@
 # 03. Kim jesteś?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 26; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **26–33**.
-- Początek numeracji drukowanej: **24**.
 - Zweryfikowana powtórka: Zawody, narodowości i pochodzenie; mianownik i narzędnik po *to jest / być*.
 - Cel ćwiczeń: Ćwicz zmianę z *to jest + mianownik* na *on/ona jest + narzędnik* przy zawodach.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

@@ -1,17 +1,11 @@
 # 04. Żyć za granicą
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 44; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **44–53**.
-- Początek numeracji drukowanej: **42**.
 - Zweryfikowana powtórka: Migracja, odmiana liczebników i wyrażenia czasu.
 - Cel ćwiczeń: Odróżniaj *od trzech miesięcy* (trwa), *przez trzy miesiące* (okres) i *trzy miesiące temu* (punkt).
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

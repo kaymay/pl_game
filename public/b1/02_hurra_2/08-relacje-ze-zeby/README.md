@@ -1,17 +1,11 @@
 # 08. Relacje z ludźmi – kobieta i mężczyzna
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 64; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **64–71**.
-- Początek numeracji drukowanej: **62**.
 - Zweryfikowana powtórka: Relacje i obowiązki, życzenia oraz rozróżnienie spójników *że* i *żeby*.
 - Cel ćwiczeń: Po *wiem* użyj *że* dla informacji, po *chcę* — *żeby* dla oczekiwania wobec drugiej osoby.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

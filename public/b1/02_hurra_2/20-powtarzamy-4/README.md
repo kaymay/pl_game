@@ -1,17 +1,11 @@
 # 20. Powtarzamy!!! 4
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 172; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **172–175**.
-- Początek numeracji drukowanej: **170**.
 - Zweryfikowana powtórka: Końcowa powtórka jednostek 16–19 i utrwalenie umiejętności A2.
 - Cel ćwiczeń: Zmień liczbę i rodzaj gramatyczny bez zmiany faktów; połącz zdarzenia i relacjonuj wypowiedzi.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

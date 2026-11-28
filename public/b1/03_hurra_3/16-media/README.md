@@ -1,17 +1,11 @@
 # 16. Czwarta władza
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 150; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **150–159**.
-- Początek numeracji drukowanej: **148**.
 - Zweryfikowana powtórka: Media, kontakt w liście i rozmowie; *nikt, nic, żaden* oraz wołacz.
 - Cel ćwiczeń: Po zaimku przeczącym zachowaj *nie* przed czasownikiem.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

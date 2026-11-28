@@ -1,17 +1,11 @@
 # 17. Sport to zdrowie?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 136; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **136–143**.
-- Początek numeracji drukowanej: **134**.
 - Zweryfikowana powtórka: Dyscypliny i preferencje; rzeczowniki odczasownikowe i wyrażenie *coś zajmuje mi…*.
 - Cel ćwiczeń: Zamień czynność na rzeczownik i powiedz, ile czasu zajmuje.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

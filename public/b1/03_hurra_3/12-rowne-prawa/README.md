@@ -1,17 +1,11 @@
 # 12. Mam do tego prawo!
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 114; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **114–123**.
-- Początek numeracji drukowanej: **112**.
 - Zweryfikowana powtórka: Równouprawnienie i dyskusja; dopełniacz nazw państw oraz formy typu *mieszkaniec* i *-anin*.
 - Cel ćwiczeń: Zastosuj *do + dopełniacz* i odróżnij *obywatele* od *mieszkańcy* w opisie społeczności.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

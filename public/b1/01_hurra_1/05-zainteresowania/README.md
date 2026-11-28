@@ -1,17 +1,11 @@
 # 05. Co lubisz robić?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 44; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **44–51**.
-- Początek numeracji drukowanej: **42**.
 - Zweryfikowana powtórka: Upodobania, uzasadnianie; *lubić* z biernikiem/bezokolicznikiem oraz *interesować się* z narzędnikiem.
 - Cel ćwiczeń: Nie przenoś końcówki z *lubię muzykę* na *interesuję się muzyką*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

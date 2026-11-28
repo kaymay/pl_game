@@ -1,17 +1,11 @@
 # 14. Turystyka
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 118; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **118–127**.
-- Początek numeracji drukowanej: **116**.
 - Zweryfikowana powtórka: Podróże, określenia miejsca po przyimkach i powtórka rozkazującego.
 - Cel ćwiczeń: Przećwicz *do / w / z*, *na + biernik / miejscownik* oraz krótkie wskazówki.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

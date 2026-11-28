@@ -1,17 +1,11 @@
 # 07. Wieś i przyroda
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 54; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **54–63**.
-- Początek numeracji drukowanej: **52**.
 - Zweryfikowana powtórka: Życie na wsi i środowisko; tworzenie i stopniowanie przysłówków.
 - Cel ćwiczeń: Powiedz *jest ciszej*, ale *wieś jest cichsza*; porównuj odczucia i zachowania.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

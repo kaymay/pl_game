@@ -1,17 +1,11 @@
 # 15. Powtórzenie 3
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 144; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **144–149**.
-- Początek numeracji drukowanej: **142**.
 - Zweryfikowana powtórka: Powtórzenie jednostek 11–14 oraz przygotowanie egzaminacyjne.
 - Cel ćwiczeń: Przećwicz argumentację, mowę zależną i celownik.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

@@ -1,17 +1,11 @@
 # 10. To już było!
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 86; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **86–93**.
-- Początek numeracji drukowanej: **84**.
 - Zweryfikowana powtórka: Relacjonowanie przeszłości; czas przeszły niedokonany oraz odmiana m.in. *iść, móc, jeść*.
 - Cel ćwiczeń: Użyj form rodzaju i liczby, zanim zaczniesz łączyć aspekty.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

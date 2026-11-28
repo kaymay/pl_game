@@ -1,17 +1,11 @@
 # 00. Proszę powtórzyć!
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 8; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **8–11**.
-- Początek numeracji drukowanej: **6**.
 - Zweryfikowana powtórka: Powitania i pożegnania, język zajęć, wymowa.
 - Cel ćwiczeń: Przygotuj trzy zwroty, które pozwolą utrzymać rozmowę nawet wtedy, gdy czegoś nie rozumiesz.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

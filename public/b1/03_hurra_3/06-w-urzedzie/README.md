@@ -1,17 +1,11 @@
 # 06. Muszę załatwić kilka spraw
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 60; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **60–69**.
-- Początek numeracji drukowanej: **58**.
 - Zweryfikowana powtórka: Załatwianie spraw, *mieć + bezokolicznik*, alternacja ę : ą, odmiana rzeczowników na *-ę*.
 - Cel ćwiczeń: Rozpoznaj polecenie *ma pan złożyć* i uprzejmie zapytaj o wymagania.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

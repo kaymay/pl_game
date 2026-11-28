@@ -1,17 +1,11 @@
 # 01. Jak masz na imię?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 12; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **12–17**.
-- Początek numeracji drukowanej: **10**.
 - Zweryfikowana powtórka: Przedstawianie się i samopoczucie; pytania z *czy* oraz *być, mieć, mieszkać*.
 - Cel ćwiczeń: Zadaj pytanie o fakt i odpowiedz pełnym zdaniem.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

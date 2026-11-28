@@ -1,17 +1,11 @@
 # 01. Osobowość
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 8; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **8–15**.
-- Początek numeracji drukowanej: **6**.
 - Zweryfikowana powtórka: Opis charakteru i porównania; przymiotniki męskoosobowe, *tak samo… jak*, *który*.
 - Cel ćwiczeń: Odróżniaj *cierpliwi koledzy* od *cierpliwe koleżanki* i dobieraj formę orzeczenia.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

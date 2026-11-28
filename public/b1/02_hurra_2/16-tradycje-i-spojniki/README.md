@@ -1,17 +1,11 @@
 # 16. Święta, uroczystości, tradycje
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 134; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **134–143**.
-- Początek numeracji drukowanej: **132**.
 - Zweryfikowana powtórka: Opowiadanie o tradycjach, życzenia, zdania złożone czasu i miejsca, spójniki.
 - Cel ćwiczeń: Uporządkuj narrację przez *kiedy / zanim / po tym jak*; uzasadnij przez *ponieważ*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

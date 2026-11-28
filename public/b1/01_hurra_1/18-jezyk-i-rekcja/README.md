@@ -1,17 +1,11 @@
 # 18. Czy lubisz uczyć się języka polskiego?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 144; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **144–147**.
-- Początek numeracji drukowanej: **142**.
 - Zweryfikowana powtórka: Kursy i opinie; dopełniacz, biernik i narzędnik po wybranych czasownikach.
 - Cel ćwiczeń: Ucz się całych par: *uczę się języka / lubię język / interesuję się językiem*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

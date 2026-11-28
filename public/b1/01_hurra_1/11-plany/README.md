@@ -1,17 +1,11 @@
 # 11. Jakie masz plany?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 94; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **94–101**.
-- Początek numeracji drukowanej: **92**.
 - Zweryfikowana powtórka: Przyszłe plany, życzenia, czas przyszły niedokonany.
 - Cel ćwiczeń: Zbuduj *będę + bezokolicznik* albo *będę + forma rodzajowa*: *będę czytać / będę czytała*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

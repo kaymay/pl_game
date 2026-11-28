@@ -1,17 +1,11 @@
 # 04. Czy masz brata?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 34; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **34–43**.
-- Początek numeracji drukowanej: **32**.
 - Zweryfikowana powtórka: Rodzina, wiek i adres; biernik liczby pojedynczej oraz zaimki dzierżawcze w mianowniku.
 - Cel ćwiczeń: Porównaj formę podmiotu (*młodszy brat*) i dopełnienia (*mam młodszego brata*).
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

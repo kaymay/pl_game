@@ -28,19 +28,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 0,
       "title": "Proszę powtórzyć!",
-      "pages": "8–11",
       "review": "Powitania i pożegnania, język zajęć, wymowa.",
       "focus": "Przygotuj trzy zwroty, które pozwolą utrzymać rozmowę nawet wtedy, gdy czegoś nie rozumiesz.",
       "examples": [
         "Przepraszam, proszę mówić wolniej.",
         "Dzień dobry. Czy może pani powtórzyć?"
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Zapisz cztery kwestie z krótkiej rozmowy w recepcji.",
       "speaking": "Nagraj powitanie, prośbę o powtórzenie i pożegnanie.",
       "selfCheck": "Porównaj zwroty formalne z cześć i na razie.",
       "handout": "01_hurra_1/00-prosze-powtorzyc/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/00-prosze-powtorzyc/audio.mp3",
         "slow": "01_hurra_1/00-prosze-powtorzyc/audio-wolno.mp3"
@@ -101,19 +99,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 1,
       "title": "Jak masz na imię?",
-      "pages": "12–17",
       "review": "Przedstawianie się i samopoczucie; pytania z czy oraz być, mieć, mieszkać.",
       "focus": "Zadaj pytanie o fakt i odpowiedz pełnym zdaniem.",
       "examples": [
         "Czy mieszkasz w Opolu? Tak, mieszkam w Opolu.",
         "Jestem z Gdyni. Mam na imię Lena."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz trzy zdania o sobie i dwa pytania do osoby, którą poznajesz.",
       "speaking": "Przedstaw się, podaj miejsce zamieszkania i zapytaj o samopoczucie.",
       "selfCheck": "Sprawdź, czy formy mam, masz, ma pasują do osób.",
       "handout": "01_hurra_1/01-przedstawianie-sie/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/01-przedstawianie-sie/audio.mp3",
         "slow": "01_hurra_1/01-przedstawianie-sie/audio-wolno.mp3"
@@ -174,19 +170,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 2,
       "title": "Mam pytanie. Co to jest?",
-      "pages": "18–25",
       "review": "Pytania o osoby i rzeczy, opis cech, mianownik liczby pojedynczej, mówić po polsku / znać język polski.",
       "focus": "Dobierz przymiotnik do rzeczownika i nie myl pytań kto? i co?.",
       "examples": [
         "To jest mała mapa. To jest nowy kolega.",
         "Mówię po polsku, ale nie znam dobrze języka polskiego."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz pokój w czterech zdaniach i dopisz dwa pytania o szczegóły.",
       "speaking": "Wskaż trzy rzeczy w pokoju i opisz je w mianowniku.",
       "selfCheck": "Sprawdź końcówki w parach nowy zeszyt / nowa mapa / nowe okno.",
       "handout": "01_hurra_1/02-kto-co-jaki/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/02-kto-co-jaki/audio.mp3",
         "slow": "01_hurra_1/02-kto-co-jaki/audio-wolno.mp3"
@@ -247,19 +241,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 3,
       "title": "Kim jesteś?",
-      "pages": "26–33",
       "review": "Zawody, narodowości i pochodzenie; mianownik i narzędnik po to jest / być.",
       "focus": "Ćwicz zmianę z to jest + mianownik na on/ona jest + narzędnik przy zawodach.",
       "examples": [
         "To jest nowa lekarka. Ona jest nową lekarką.",
         "On jest dobrym kucharzem."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Przedstaw dwie osoby; każdej przypisz zawód i miejsce pochodzenia.",
       "speaking": "W 45 sekund przedstaw się na pierwszym spotkaniu zespołu.",
       "selfCheck": "Sprawdź przymiotnik i rzeczownik po jestem/jest.",
       "handout": "01_hurra_1/03-zawody-i-pochodzenie/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/03-zawody-i-pochodzenie/audio.mp3",
         "slow": "01_hurra_1/03-zawody-i-pochodzenie/audio-wolno.mp3"
@@ -320,19 +312,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 4,
       "title": "Czy masz brata?",
-      "pages": "34–43",
       "review": "Rodzina, wiek i adres; biernik liczby pojedynczej oraz zaimki dzierżawcze w mianowniku.",
       "focus": "Porównaj formę podmiotu (młodszy brat) i dopełnienia (mam młodszego brata).",
       "examples": [
         "Moja kuzynka ma dwadzieścia dwa lata.",
         "Mam starszą siostrę i młodszego brata."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz swoją lub fikcyjną rodzinę w pięciu zdaniach; podaj wiek dwóch osób.",
       "speaking": "Przedstaw dwie osoby i zadaj rozmówcy pytanie o rodzinę.",
       "selfCheck": "Podkreśl podmiot, a potem dopełnienie po mam.",
       "handout": "01_hurra_1/04-rodzina-i-biernik/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/04-rodzina-i-biernik/audio.mp3",
         "slow": "01_hurra_1/04-rodzina-i-biernik/audio-wolno.mp3"
@@ -393,19 +383,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 5,
       "title": "Co lubisz robić?",
-      "pages": "44–51",
       "review": "Upodobania, uzasadnianie; lubić z biernikiem/bezokolicznikiem oraz interesować się z narzędnikiem.",
       "focus": "Nie przenoś końcówki z lubię muzykę na interesuję się muzyką.",
       "examples": [
         "Lubię fotografować. Lubię fotografię.",
         "Interesuję się muzyką filmową."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz pięć zdań o wolnym czasie: czynność, częstotliwość i powód.",
       "speaking": "Porównaj swoje hobby z hobby znajomego; użyj bo i ale.",
       "selfCheck": "Sprawdź, przy którym czasowniku potrzebny jest narzędnik.",
       "handout": "01_hurra_1/05-zainteresowania/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/05-zainteresowania/audio.mp3",
         "slow": "01_hurra_1/05-zainteresowania/audio-wolno.mp3"
@@ -466,19 +454,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 6,
       "title": "Proszę rachunek.",
-      "pages": "52–59",
       "review": "Zamawianie, ceny, jeść/pić i przyimek z + narzędnik w nazwach dań.",
       "focus": "Zamów jedzenie pełnym zwrotem, powtórz cenę i poprawnie nazwij dodatek.",
       "examples": [
         "Poproszę herbatę z cytryną.",
         "To kosztuje dwadzieścia cztery złote."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz zamówienie na dwa dania i napój; dopisz pytanie o cenę.",
       "speaking": "Odegraj w restauracji zamówienie i prośbę o rachunek.",
       "selfCheck": "Powtórz liczby i nie myl złote z złotych.",
       "handout": "01_hurra_1/06-w-restauracji/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/06-w-restauracji/audio.mp3",
         "slow": "01_hurra_1/06-w-restauracji/audio-wolno.mp3"
@@ -539,19 +525,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 7,
       "title": "Zwykle nic nie robię.",
-      "pages": "60–67",
       "review": "Rutyna, godziny, podstawowe czasowniki ruchu iść/chodzić, jechać/jeździć.",
       "focus": "Odróżnij czynność w drodze teraz od tego, co robisz zwykle.",
       "examples": [
         "Zwykle jeżdżę autobusem, dziś jadę tramwajem.",
         "Co tydzień chodzimy na basen. Teraz idziemy do sklepu."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Wypisz plan dnia i zaznacz jedną zmianę względem rutyny.",
       "speaking": "Opowiedz o zwykłym dniu, potem o tym, co robisz inaczej dziś.",
       "selfCheck": "Użyj teraz i zwykle z różnymi formami ruchu.",
       "handout": "01_hurra_1/07-rutyna-i-ruch/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/07-rutyna-i-ruch/audio.mp3",
         "slow": "01_hurra_1/07-rutyna-i-ruch/audio-wolno.mp3"
@@ -612,19 +596,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 8,
       "title": "Może pójdziemy do kina?",
-      "pages": "68–77",
       "review": "Propozycje i umawianie się; dopełniacz po do i przy negacji, biernik po na w celu ruchu.",
       "focus": "Ustal godzinę i użyj do kina / na film / nie mam czasu.",
       "examples": [
         "Pójdziemy do kina na komedię.",
         "Nie mam dziś wolnego wieczoru."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Zaproś koleżankę i podaj drugi termin oraz miejsce.",
       "speaking": "Odrzuć propozycję i zaproponuj alternatywę z powodem.",
       "selfCheck": "Sprawdź trzy różne wyzwalacze przypadku: do, na i nie mam.",
       "handout": "01_hurra_1/08-spotkanie-i-dopelniacz/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/08-spotkanie-i-dopelniacz/audio.mp3",
         "slow": "01_hurra_1/08-spotkanie-i-dopelniacz/audio-wolno.mp3"
@@ -685,19 +667,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 9,
       "title": "Robimy zakupy.",
-      "pages": "78–85",
       "review": "Zakupy, ubrania, dopełniacz liczby mnogiej przy ilości, zaimki w celowniku.",
       "focus": "Ćwicz ilości i zmianę podoba mi się / podobają mi się.",
       "examples": [
         "Poproszę kilogram pomidorów.",
         "Podobają mi się zielone spodnie."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz listę z ilościami i krótką wiadomość o tym, czego nie kupisz.",
       "speaking": "Zagraj klienta: poproś o rozmiar, porównaj dwa kolory i uzasadnij wybór.",
       "selfCheck": "Sprawdź końcówki po kilogram i nie kupuję.",
       "handout": "01_hurra_1/09-zakupy-i-ilosci/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/09-zakupy-i-ilosci/audio.mp3",
         "slow": "01_hurra_1/09-zakupy-i-ilosci/audio-wolno.mp3"
@@ -758,19 +738,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 10,
       "title": "To już było!",
-      "pages": "86–93",
       "review": "Relacjonowanie przeszłości; czas przeszły niedokonany oraz odmiana m.in. iść, móc, jeść.",
       "focus": "Użyj form rodzaju i liczby, zanim zaczniesz łączyć aspekty.",
       "examples": [
         "Wczoraj szłam do pracy. Paweł szedł do sklepu.",
         "Dzieci jadły śniadanie w domu."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "W pięciu zdaniach opisz wczorajszy poranek; podaj dwie godziny lub okresy.",
       "speaking": "Nagraj 60 sekund o tym, co robiłeś/robiłaś w ubiegłym tygodniu.",
       "selfCheck": "Powiedz tę samą historię jako ja, on/ona i my; sprawdź końcówki.",
       "handout": "01_hurra_1/10-pierwszy-czas-przeszly/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/10-pierwszy-czas-przeszly/audio.mp3",
         "slow": "01_hurra_1/10-pierwszy-czas-przeszly/audio-wolno.mp3"
@@ -831,19 +809,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 11,
       "title": "Jakie masz plany?",
-      "pages": "94–101",
       "review": "Przyszłe plany, życzenia, czas przyszły niedokonany.",
       "focus": "Zbuduj będę + bezokolicznik albo będę + forma rodzajowa: będę czytać / będę czytała.",
       "examples": [
         "Będziemy pracować w domu.",
         "Wieczorem będę odpoczywał."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz plan tygodnia z dwiema czynnościami regularnymi i jednym wyjątkiem.",
       "speaking": "Powiedz, co robiłeś/robiłaś w ubiegłym tygodniu i co będziesz robić w następnym.",
       "selfCheck": "Nie dodawaj będę do dokonanego zrobię.",
       "handout": "01_hurra_1/11-plany/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/11-plany/audio.mp3",
         "slow": "01_hurra_1/11-plany/audio-wolno.mp3"
@@ -904,19 +880,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 12,
       "title": "Gdzie jesteś?",
-      "pages": "102–109",
       "review": "Lokalizacja i pytanie o drogę; miejscownik przy w, na, przy, po, o.",
       "focus": "Ćwicz miejscownik przymiotników i rzeczowników w odpowiedzi na gdzie? lub o czym?.",
       "examples": [
         "Jestem w małym sklepie przy rynku.",
         "Na parterze rozmawiamy o planie."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Podaj w wiadomości trzy wskazówki ułatwiające znalezienie miejsca spotkania.",
       "speaking": "Wyjaśnij rozmówcy, gdzie jesteś i co jest obok.",
       "selfCheck": "Sprawdź zarówno przymiotnik, jak i rzeczownik w miejscowniku.",
       "handout": "01_hurra_1/12-miejscownik-w-miescie/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/12-miejscownik-w-miescie/audio.mp3",
         "slow": "01_hurra_1/12-miejscownik-w-miescie/audio-wolno.mp3"
@@ -977,19 +951,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 13,
       "title": "Jadę na urlop!",
-      "pages": "110–117",
       "review": "Podróże i pytanie o informacje; przypadki po do, u, na, nad, w.",
       "focus": "Porównaj kierunek z miejscem: do Gdyni / w Gdyni, nad morze / nad morzem.",
       "examples": [
         "Jedziemy na kemping. Śpimy na kempingu.",
         "Jadę do cioci. Mieszkam u cioci."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Wyślij plan wyjazdu: cel, nocleg i plan na złą pogodę.",
       "speaking": "Wybierz połączenie i zapytaj w informacji o godzinę oraz miejsce odjazdu.",
       "selfCheck": "Przy każdym przykładzie dopisz pytanie gdzie? lub dokąd?.",
       "handout": "01_hurra_1/13-kierunek-i-miejsce/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/13-kierunek-i-miejsce/audio.mp3",
         "slow": "01_hurra_1/13-kierunek-i-miejsce/audio-wolno.mp3"
@@ -1050,19 +1022,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 14,
       "title": "Szukam mieszkania.",
-      "pages": "118–123",
       "review": "Wynajem i wyposażenie; przypadki po przyimkach miejsca oraz mianownik niemęskoosobowy liczby mnogiej.",
       "focus": "Ćwicz szukać + dopełniacz, obok + dopełniacz oraz między + narzędnik.",
       "examples": [
         "Szukam jasnego mieszkania.",
         "Między dwoma oknami stoją niskie szafy."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz pięciozdaniową odpowiedź na ogłoszenie o wynajmie; zadaj dwa pytania.",
       "speaking": "Opisz przedmioty w pokoju i podaj ich położenie względem siebie.",
       "selfCheck": "Zaznacz przypadek po każdym przyimku i zgodę w liczbie mnogiej.",
       "handout": "01_hurra_1/14-szukanie-mieszkania/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/14-szukanie-mieszkania/audio.mp3",
         "slow": "01_hurra_1/14-szukanie-mieszkania/audio-wolno.mp3"
@@ -1123,19 +1093,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 15,
       "title": "Wszystko mnie boli!",
-      "pages": "124–131",
       "review": "Samopoczucie, pogoda i części ciała; boli / bolą mnie, przymiotnik a przysłówek.",
       "focus": "Wybierz boli z jednym podmiotem i bolą z podmiotem w liczbie mnogiej; odróżnij zły od źle.",
       "examples": [
         "Boli mnie głowa. Bolą mnie plecy.",
         "Czuję się źle, ale dziś jest ciepło."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Zapisz krótką prośbę do rejestracji: powód i dwa terminy.",
       "speaking": "Odegraj telefon: podaj objaw, czas trwania i dogodną porę.",
       "selfCheck": "Użyj co najmniej po jednym boli mnie i bolą mnie.",
       "handout": "01_hurra_1/15-objawy-i-pogoda/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/15-objawy-i-pogoda/audio.mp3",
         "slow": "01_hurra_1/15-objawy-i-pogoda/audio-wolno.mp3"
@@ -1196,19 +1164,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 16,
       "title": "Urodziłem się w Polsce.",
-      "pages": "132–135",
       "review": "Biografia; czas przeszły dokonany oraz zestawienie procesu i rezultatu.",
       "focus": "Odróżnij trwającą czynność od decyzji lub zakończonego wydarzenia.",
       "examples": [
         "Przez rok szukała pracy. W maju znalazła pracę.",
         "Kiedy kończyliśmy kurs, Ola zdała egzamin."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz trzy momenty z biografii i czynność trwającą między nimi.",
       "speaking": "Powiedz w minutę, jak zaczęła się ważna zmiana i czym się skończyła.",
       "selfCheck": "Otocz kółkiem formy opisujące wynik; sprawdź końcówki rodzaju.",
       "handout": "01_hurra_1/16-biografia-i-aspekt/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/16-biografia-i-aspekt/audio.mp3",
         "slow": "01_hurra_1/16-biografia-i-aspekt/audio-wolno.mp3"
@@ -1269,19 +1235,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 17,
       "title": "Sport to zdrowie?",
-      "pages": "136–143",
       "review": "Dyscypliny i preferencje; rzeczowniki odczasownikowe i wyrażenie coś zajmuje mi….",
       "focus": "Zamień czynność na rzeczownik i powiedz, ile czasu zajmuje.",
       "examples": [
         "Pływam → pływanie.",
         "Dojazd na basen zajmuje mi dwadzieścia minut."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz plan aktywności z czasem każdej czynności i jednym powodem wyboru.",
       "speaking": "Porównaj dwie formy ruchu i wskaż, która jest dla ciebie łatwiejsza.",
       "selfCheck": "Nie przypisuj formy czasownika osobie, jeśli podmiotem jest dojazd lub bieganie.",
       "handout": "01_hurra_1/17-sport-frekwencja/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/17-sport-frekwencja/audio.mp3",
         "slow": "01_hurra_1/17-sport-frekwencja/audio-wolno.mp3"
@@ -1342,19 +1306,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 18,
       "title": "Czy lubisz uczyć się języka polskiego?",
-      "pages": "144–147",
       "review": "Kursy i opinie; dopełniacz, biernik i narzędnik po wybranych czasownikach.",
       "focus": "Ucz się całych par: uczę się języka / lubię język / interesuję się językiem.",
       "examples": [
         "Uczę się polskiej gramatyki.",
         "Zajmuję się polską literaturą."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz pięć zdań o swoim kursie i dwie rady dla nowego uczestnika.",
       "speaking": "W minutę opowiedz o metodzie uczenia się i podaj przykład.",
       "selfCheck": "Do każdego uczonego czasownika dopisz pytanie przypadku.",
       "handout": "01_hurra_1/18-jezyk-i-rekcja/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/18-jezyk-i-rekcja/audio.mp3",
         "slow": "01_hurra_1/18-jezyk-i-rekcja/audio-wolno.mp3"
@@ -1415,19 +1377,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 19,
       "title": "Wszystkiego najlepszego!",
-      "pages": "148–153",
       "review": "Święta, tradycje i życzenia; schemat życzyć komu? czego?.",
       "focus": "Po życzyć odróżnij odbiorcę w celowniku od treści w dopełniaczu.",
       "examples": [
         "Życzę ci zdrowia i spokoju.",
         "Życzymy państwu udanego urlopu."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz dwa krótkie życzenia: dla koleżanki i dla osoby, której mówisz pan/pani.",
       "speaking": "Złóż życzenia i opowiedz, co zrobiliście podczas uroczystości.",
       "selfCheck": "Wskaż komu? i czego?. Sprawdź końcówki czasu przeszłego.",
       "handout": "01_hurra_1/19-zyczenia/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/19-zyczenia/audio.mp3",
         "slow": "01_hurra_1/19-zyczenia/audio-wolno.mp3"
@@ -1488,19 +1448,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-1",
       "number": 20,
       "title": "To jest moja wizytówka.",
-      "pages": "154–159",
       "review": "Sprawy biurowe, krótka wypowiedź oficjalna, prośba o pomoc i zapożyczenia.",
       "focus": "Zgłoś problem i poproś o konkretną czynność, stosując odpowiedni rejestr.",
       "examples": [
         "Czy może pani sprawdzić drukarkę?",
         "Nie mogę otworzyć załącznika."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz 50–70 słów: zgłoś błąd w pliku, poproś o pomoc i podaj termin.",
       "speaking": "Powiedz w 45 sekund, co zrobiłeś/zrobiłaś i jakiej pomocy teraz potrzebujesz.",
       "selfCheck": "Zakończ powtórkę A1: bez notatek daj po jednym przykładzie w czasie przeszłym, przyszłym i z miejscownikiem.",
       "handout": "01_hurra_1/20-biuro-i-pomoc/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/20-biuro-i-pomoc/audio.mp3",
         "slow": "01_hurra_1/20-biuro-i-pomoc/audio-wolno.mp3"
@@ -1561,19 +1519,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 1,
       "title": "Osobowość",
-      "pages": "8–15",
       "review": "Opis charakteru i porównania; przymiotniki męskoosobowe, tak samo… jak, który.",
       "focus": "Odróżniaj cierpliwi koledzy od cierpliwe koleżanki i dobieraj formę orzeczenia.",
       "examples": [
         "Nowi koledzy są cierpliwi. Nowe koleżanki są cierpliwe.",
         "Ola jest tak samo dokładna jak Ula."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz dwie osoby w e-mailu (70–90 słów), podając przykład zachowania zamiast samych cech.",
       "speaking": "Przedstaw dwie grupy ze zdjęcia lub z pamięci. Porównaj je neutralnie.",
       "selfCheck": "Zaznacz liczbę mnogą męskoosobową w podmiocie i przymiotniku.",
       "handout": "02_hurra_2/01-osobowosc/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/01-osobowosc/audio.mp3",
         "slow": "02_hurra_2/01-osobowosc/audio-wolno.mp3"
@@ -1640,19 +1596,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 2,
       "title": "Praca",
-      "pages": "16–23",
       "review": "Warunki pracy i opinie; liczba mnoga rzeczowników i zaimków męskoosobowych, każdy / wszyscy.",
       "focus": "Ćwicz pracownicy, ci pracownicy, wszyscy pracownicy i kontrast z te osoby.",
       "examples": [
         "Każdy pracownik ma przerwę. Wszyscy pracownicy mają przerwę.",
         "Ci kierowcy zaczęli wcześniej. Te pracownice zaczęły później."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz krótkie ogłoszenie o pracy: godziny, obowiązki, warunki i kontakt.",
       "speaking": "Porównaj zmiany poranną i popołudniową i uzasadnij preferencję.",
       "selfCheck": "Sprawdź pary ci–te, przyszli–przyszły, każdy–wszyscy.",
       "handout": "02_hurra_2/02-praca-i-liczba-mnoga/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/02-praca-i-liczba-mnoga/audio.mp3",
         "slow": "02_hurra_2/02-praca-i-liczba-mnoga/audio-wolno.mp3"
@@ -1719,19 +1673,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 3,
       "title": "To już historia…",
-      "pages": "24–31",
       "review": "Daty, biografia i opowiadanie; powtórzenie czasu przeszłego dokonanego i niedokonanego.",
       "focus": "Zestaw czynność w toku z wydarzeniem, które przerywa lub zamyka etap.",
       "examples": [
         "Kiedy pisałam wiadomość, zadzwonił telefon.",
         "Przeprowadziliśmy się w maju dwa tysiące dwudziestego roku."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz przeprowadzkę lub zmianę szkoły (80–100 słów). Uwzględnij tło, datę i wynik.",
       "speaking": "W 90 sekund opowiedz o niespodziewanym zdarzeniu; użyj kiedy i w końcu.",
       "selfCheck": "Sprawdź osobę, rodzaj i aspekt każdego czasownika w przeszłości.",
       "handout": "02_hurra_2/03-daty-i-aspekt/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/03-daty-i-aspekt/audio.mp3",
         "slow": "02_hurra_2/03-daty-i-aspekt/audio-wolno.mp3"
@@ -1798,19 +1750,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 4,
       "title": "Plany na przyszłość",
-      "pages": "32–39",
       "review": "Edukacja i plany, przyszłość aspektu dokonanego i niedokonanego, realny warunek z jeśli / jeżeli.",
       "focus": "Rozróżniaj czynność lub rutynę (będę pisać) od zaplanowanego rezultatu (napiszę).",
       "examples": [
         "Będziemy ćwiczyć co wieczór.",
         "Jeśli dziś skończę formularz, jutro go wyślę."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Wyślij wiadomość o wyborze kursu (80–100 słów); opisz warunek i plan awaryjny.",
       "speaking": "Powiedz, co zrobisz raz, a co będziesz robić regularnie.",
       "selfCheck": "Nie twórz form w rodzaju będę napisać.",
       "handout": "02_hurra_2/04-przyszlosc-i-warunek/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/04-przyszlosc-i-warunek/audio.mp3",
         "slow": "02_hurra_2/04-przyszlosc-i-warunek/audio-wolno.mp3"
@@ -1877,19 +1827,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 5,
       "title": "Powtarzamy!!! 1",
-      "pages": "40–45",
       "review": "Powtórzenie jednostek 1–4: praca, charakter, czas przeszły i przyszły.",
       "focus": "Sprawdź zgodę grupy osób i odróżniaj formy czynności od efektu.",
       "examples": [
         "Nowi pracownicy uczyli się obsługi programu.",
         "Jutro ukończą szkolenie."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz osiem zdań o pierwszym dniu na kursie i planie na kolejny tydzień.",
       "speaking": "Powiedz, jakie zalety powinien mieć dobry kolega lub dobra koleżanka z zespołu.",
       "selfCheck": "Zaznacz wszystkie formy liczby mnogiej. Zmień wybraną grupę na niemęskoosobową.",
       "handout": "02_hurra_2/05-powtarzamy-1/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/05-powtarzamy-1/audio.mp3",
         "slow": "02_hurra_2/05-powtarzamy-1/audio-wolno.mp3"
@@ -1956,19 +1904,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 6,
       "title": "Miasto",
-      "pages": "46–53",
       "review": "Porównywanie miast i dzielnic; stopniowanie przymiotników, miejscownik pojedynczy i mnogi.",
       "focus": "Ćwicz w nowych budynkach i kontrast w bibliotece / do biblioteki.",
       "examples": [
         "Ta dzielnica jest spokojniejsza od centrum.",
         "W nowych parkach jest więcej ławek."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz dzielnicę, porównaj ją z centrum i wymień zaletę oraz wadę.",
       "speaking": "Podaj drogę do wybranego miejsca, a potem powiedz, gdzie tam czekasz.",
       "selfCheck": "Sprawdź formy w + miejscownik, do + dopełniacz, od + dopełniacz.",
       "handout": "02_hurra_2/06-miasto-i-miejscownik/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/06-miasto-i-miejscownik/audio.mp3",
         "slow": "02_hurra_2/06-miasto-i-miejscownik/audio-wolno.mp3"
@@ -2035,19 +1981,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 7,
       "title": "Wieś i przyroda",
-      "pages": "54–63",
       "review": "Życie na wsi i środowisko; tworzenie i stopniowanie przysłówków.",
       "focus": "Powiedz jest ciszej, ale wieś jest cichsza; porównuj odczucia i zachowania.",
       "examples": [
         "Tutaj oddycha się swobodniej.",
         "Do sklepu jedzie się dłużej niż przedtem."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Porównaj wieś i miasto w 80–100 słowach. Podaj dwa wyjątki od swoich uogólnień.",
       "speaking": "Porównaj zwykły dzień w dwóch miejscach, używając trzech stopni wyższych przysłówka.",
       "selfCheck": "Zaznacz słowa opisujące sposób lub częstotliwość, nie rzeczowniki.",
       "handout": "02_hurra_2/07-wies-i-porownania/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/07-wies-i-porownania/audio.mp3",
         "slow": "02_hurra_2/07-wies-i-porownania/audio-wolno.mp3"
@@ -2114,19 +2058,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 8,
       "title": "Relacje z ludźmi – kobieta i mężczyzna",
-      "pages": "64–71",
       "review": "Relacje i obowiązki, życzenia oraz rozróżnienie spójników że i żeby.",
       "focus": "Po wiem użyj że dla informacji, po chcę — żeby dla oczekiwania wobec drugiej osoby.",
       "examples": [
         "Wiem, że wrócisz późno.",
         "Chcę, żebyś zadzwoniła, kiedy wyjdziesz."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz wiadomość z dwiema uprzejmymi prośbami i informacją o wspólnym planie.",
       "speaking": "W parze rozdzielcie obowiązki i uzgodnijcie jeden wyjątek.",
       "selfCheck": "Wskaż, kto ma wykonać czynność po żeby.",
       "handout": "02_hurra_2/08-relacje-ze-zeby/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/08-relacje-ze-zeby/audio.mp3",
         "slow": "02_hurra_2/08-relacje-ze-zeby/audio-wolno.mp3"
@@ -2193,19 +2135,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 9,
       "title": "Przyjaźń",
-      "pages": "72–81",
       "review": "Przyjaźń i zaufanie; tryb warunkowy, rekcja, celownik pojedynczy i mnogi, odmiana przyjaciel.",
       "focus": "Ćwicz pomagam przyjacielowi / przyjaciołom i hipotetyczną radę.",
       "examples": [
         "Ufam moim przyjaciołom.",
         "Gdybym miała czas, pomogłabym koleżance."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz wiadomość z podziękowaniem i zaoferuj pomoc w innej sprawie.",
       "speaking": "Uzgodnij z przyjacielem pomoc w dwóch terminach; grzecznie odrzuć jeden.",
       "selfCheck": "W trzech przykładach odpowiedz na komu? zarówno w liczbie pojedynczej, jak i mnogiej.",
       "handout": "02_hurra_2/09-przyjazn-i-celownik/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/09-przyjazn-i-celownik/audio.mp3",
         "slow": "02_hurra_2/09-przyjazn-i-celownik/audio-wolno.mp3"
@@ -2272,19 +2212,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 10,
       "title": "Powtarzamy!!! 2",
-      "pages": "82–87",
       "review": "Powtórzenie jednostek 6–9: porównania, lokalizacja i relacje.",
       "focus": "Połącz miejscownik mnogi z celownikiem i poradą warunkową.",
       "examples": [
         "W nowych blokach łatwiej spotkać się z sąsiadami.",
         "Gdybym miała miejsce, pomogłabym sąsiadkom."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Zaproponuj miejsce zebrania i uzasadnij wybór; uwzględnij warunek pogodowy.",
       "speaking": "Zareaguj na inną propozycję: zgódź się częściowo i znajdź kompromis.",
       "selfCheck": "Przy każdym błędzie zapisz osobno przypadek, formę przymiotnika i formę rzeczownika.",
       "handout": "02_hurra_2/10-powtarzamy-2/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/10-powtarzamy-2/audio.mp3",
         "slow": "02_hurra_2/10-powtarzamy-2/audio-wolno.mp3"
@@ -2351,19 +2289,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 11,
       "title": "Sprzęty domowe",
-      "pages": "88–97",
       "review": "Zastosowanie sprzętów, rzeczowniki odczasownikowe, formy bezosobowe i powtórka aspektu.",
       "focus": "Nazwij przeznaczenie przedmiotu: służy do + dopełniacz. Porównaj używa się z używano.",
       "examples": [
         "Ta szczotka służy do czyszczenia butów.",
         "Wczoraj wymieniono filtr."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Przygotuj trzyzdaniową instrukcję obsługi i krótką reklamę tego samego sprzętu.",
       "speaking": "Wyjaśnij różnicę między dwoma urządzeniami; wspomnij o problemie z przeszłości.",
       "selfCheck": "Pokaż, które zdanie opisuje przeznaczenie, a które zakończony wynik.",
       "handout": "02_hurra_2/11-sprzety-domowe/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/11-sprzety-domowe/audio.mp3",
         "slow": "02_hurra_2/11-sprzety-domowe/audio-wolno.mp3"
@@ -2430,19 +2366,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 12,
       "title": "Technika i wynalazki",
-      "pages": "98–107",
       "review": "Skarga i reklamacja; imiesłów bierny i strona bierna.",
       "focus": "W reklamacji podaj fakt (produkt został dostarczony) i konkretne żądanie.",
       "examples": [
         "Drukarka została kupiona w maju.",
         "Przesyłka jest uszkodzona."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz reklamację (90–110 słów): zakup, usterka, żądanie i załącznik.",
       "speaking": "W rozmowie przyjmij pierwszą ofertę albo podaj powód odmowy i rozwiązanie.",
       "selfCheck": "Sprawdź zgodę formy biernej z rzeczą i przypadek po wymiana.",
       "handout": "02_hurra_2/12-reklamacja/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/12-reklamacja/audio.mp3",
         "slow": "02_hurra_2/12-reklamacja/audio-wolno.mp3"
@@ -2509,19 +2443,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 13,
       "title": "Samopoczucie",
-      "pages": "108–117",
       "review": "Doradzanie i odradzanie, tryb rozkazujący w twierdzeniu i przeczeniu, zaimki celownika.",
       "focus": "Porównaj pojedyncze polecenie odpocznij z nawykiem odpoczywaj i zakazem nie spiesz się.",
       "examples": [
         "Odpocznij po pracy. Nie odkładaj rozmowy na później.",
         "Pomogę ci, jeśli chcesz."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz do znajomej trzy rady: jedną na dziś, jedną na co dzień i jedno odradzenie.",
       "speaking": "Poproś o radę i odpowiedz na nią, wyjaśniając, co ci pasuje.",
       "selfCheck": "Podkreśl twierdzące i przeczące formy trybu rozkazującego.",
       "handout": "02_hurra_2/13-samopoczucie-i-rozkazy/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/13-samopoczucie-i-rozkazy/audio.mp3",
         "slow": "02_hurra_2/13-samopoczucie-i-rozkazy/audio-wolno.mp3"
@@ -2588,19 +2520,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 14,
       "title": "Turystyka",
-      "pages": "118–127",
       "review": "Podróże, określenia miejsca po przyimkach i powtórka rozkazującego.",
       "focus": "Przećwicz do / w / z, na + biernik / miejscownik oraz krótkie wskazówki.",
       "examples": [
         "Wejdź na wieżę. Na wieży zrób zdjęcie.",
         "Wyszliśmy z muzeum i poszliśmy do parku."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz plan krótkiej wycieczki: start, dwa przystanki i wskazówka na złą pogodę.",
       "speaking": "Wydaj trzy wskazówki, jak dojść z dworca na rynek, i opisz, gdzie poczekasz.",
       "selfCheck": "Oznacz skąd?, gdzie? i dokąd? przy wszystkich miejscach.",
       "handout": "02_hurra_2/14-turystyka-i-przyimki/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/14-turystyka-i-przyimki/audio.mp3",
         "slow": "02_hurra_2/14-turystyka-i-przyimki/audio-wolno.mp3"
@@ -2667,19 +2597,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 15,
       "title": "Powtarzamy!!! 3",
-      "pages": "128–133",
       "review": "Powtórzenie jednostek 11–14: technika, zdrowie, podróże i instrukcje.",
       "focus": "W jednej historii użyj polecenia, aspektu i formy po przyimku.",
       "examples": [
         "Nie używaj uszkodzonego sprzętu.",
         "Po powrocie z parku zgłosiliśmy usterkę."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz po zdarzeniu wiadomość do wypożyczalni: problem, działanie i wynik.",
       "speaking": "Odegraj telefon z trasy: zgłoś usterkę, umów miejsce i potwierdź rozwiązanie.",
       "selfCheck": "Sprawdź, czy instrukcje są wykonalne i czy relacja jest w czasie przeszłym.",
       "handout": "02_hurra_2/15-powtarzamy-3/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/15-powtarzamy-3/audio.mp3",
         "slow": "02_hurra_2/15-powtarzamy-3/audio-wolno.mp3"
@@ -2746,19 +2674,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 16,
       "title": "Święta, uroczystości, tradycje",
-      "pages": "134–143",
       "review": "Opowiadanie o tradycjach, życzenia, zdania złożone czasu i miejsca, spójniki.",
       "focus": "Uporządkuj narrację przez kiedy / zanim / po tym jak; uzasadnij przez ponieważ.",
       "examples": [
         "Zanim goście przyszli, przygotowaliśmy stół.",
         "Spotykamy się tam, gdzie jest więcej miejsca."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz uroczystość (90–110 słów): przygotowanie, niespodzianka i zakończenie.",
       "speaking": "Opowiedz o zwyczaju i wyjaśnij, dlaczego jest ważny lub dlaczego się zmienił.",
       "selfCheck": "Sprawdź kolejność wydarzeń i przecinki przy łączeniu zdań.",
       "handout": "02_hurra_2/16-tradycje-i-spojniki/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/16-tradycje-i-spojniki/audio.mp3",
         "slow": "02_hurra_2/16-tradycje-i-spojniki/audio-wolno.mp3"
@@ -2825,19 +2751,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 17,
       "title": "Internet",
-      "pages": "144–153",
       "review": "Funkcje internetu; zdania celowe z żeby, zdania przydawkowe z który, rzeczowniki odczasownikowe.",
       "focus": "Oddziel cel działania (żeby) od opisu rzeczy (który).",
       "examples": [
         "Otworzyłam mapę, żeby znaleźć drogę.",
         "To jest strona, na której znalazłam mapę."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz instrukcję przystąpienia do kursu; wyjaśnij cel dwóch kroków.",
       "speaking": "Przekonaj znajomego do użycia aplikacji i wskaż jedno ograniczenie.",
       "selfCheck": "Sprawdź rodzaj i przypadek zaimka po przyimku.",
       "handout": "02_hurra_2/17-internet-i-cel/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/17-internet-i-cel/audio.mp3",
         "slow": "02_hurra_2/17-internet-i-cel/audio-wolno.mp3"
@@ -2904,19 +2828,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 18,
       "title": "Prasa i książka",
-      "pages": "154–163",
       "review": "Książki i prasa, recenzowanie, zdania pełniące funkcję podmiotu lub dopełnienia.",
       "focus": "Ćwicz to, że… w funkcji podmiotu oraz uważam, że… w funkcji dopełnienia.",
       "examples": [
         "To, że książka jest krótka, nie oznacza, że jest prosta.",
         "Uważam, że warto ją przeczytać."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz krótką recenzję z dwiema opiniami i podaj szczegół na poparcie jednej z nich.",
       "speaking": "Poleć książkę osobie, która czyta rzadko; odpowiedz na zastrzeżenie.",
       "selfCheck": "Odróżnij element fabuły od opinii i sprawdź przecinek przed że.",
       "handout": "02_hurra_2/18-ksiazki-i-opinie/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/18-ksiazki-i-opinie/audio.mp3",
         "slow": "02_hurra_2/18-ksiazki-i-opinie/audio-wolno.mp3"
@@ -2983,19 +2905,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 19,
       "title": "Kino czy telewizja",
-      "pages": "164–171",
       "review": "Kino i telewizja, opinia i cytowanie; mowa zależna.",
       "focus": "Przekaż pytanie przez czy / kiedy, a stwierdzenie przez że. Pilnuj zaimków.",
       "examples": [
         "Ania zapytała, czy obejrzymy film razem.",
         "Olek powiedział, że nie może przyjść w piątek."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz znajomemu streszczenie ustaleń o filmie, używając dwóch zdań mowy zależnej.",
       "speaking": "Uzgodnij repertuar, godzinę i miejsce; potem przekaż ustalenia trzeciej osobie.",
       "selfCheck": "Sprawdź, czy nie zostawiłeś/zostawiłaś ja/mój przy relacji o innej osobie.",
       "handout": "02_hurra_2/19-kino-i-mowa-zalezna/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/19-kino-i-mowa-zalezna/audio.mp3",
         "slow": "02_hurra_2/19-kino-i-mowa-zalezna/audio-wolno.mp3"
@@ -3062,19 +2982,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-2",
       "number": 20,
       "title": "Powtarzamy!!! 4",
-      "pages": "172–175",
       "review": "Końcowa powtórka jednostek 16–19 i utrwalenie umiejętności A2.",
       "focus": "Zmień liczbę i rodzaj gramatyczny bez zmiany faktów; połącz zdarzenia i relacjonuj wypowiedzi.",
       "examples": [
         "Nowi goście przyszli. Nowe osoby przyszły.",
         "Mimo że padało, wyszliśmy na zewnątrz."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz e-mail o wydarzeniu: relacja, powód zmiany i rekomendacja (100 słów).",
       "speaking": "W 90 sekund zrelacjonuj zdarzenie i powiedz, co zrobił(a)byś inaczej.",
       "selfCheck": "Zapisz trzy błędy do naprawy: jeden przypadek, jedna forma przeszła i jedna forma mnoga.",
       "handout": "02_hurra_2/20-powtarzamy-4/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/20-powtarzamy-4/audio.mp3",
         "slow": "02_hurra_2/20-powtarzamy-4/audio-wolno.mp3"
@@ -3141,19 +3059,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 0,
       "title": "Przed egzaminem z polskiego",
-      "pages": "8–13",
       "review": "Polecenia egzaminacyjne, mianownik liczby mnogiej, aspekt.",
       "focus": "Przeczytaj polecenie przed tekstem. Dopasuj znaczy połącz w pary, a podkreśl — zaznacz linią pod wyrazem.",
       "examples": [
         "Nowy kandydat → nowi kandydaci.",
         "Nowe drzwi są zamknięte."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz cztery polecenia do quizu: zaznacz, dopasuj, uzupełnij, podkreśl.",
       "speaking": "W minutę opowiedz, jak sprawdzasz odpowiedzi na teście.",
       "selfCheck": "Powiedz, czego wymaga polecenie, zanim zaczniesz odpowiadać.",
       "handout": "03_hurra_3/00-przed-egzaminem/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/00-przed-egzaminem/audio.mp3",
         "slow": "03_hurra_3/00-przed-egzaminem/audio-wolno.mp3"
@@ -3220,19 +3136,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 1,
       "title": "Mam to na końcu języka",
-      "pages": "14–25",
       "review": "Nauka języków, określanie sposobu, udzielanie rad, jak? / jaki?.",
       "focus": "Użyj przysłówka po pytaniu jak?, a przymiotnika przy rzeczowniku.",
       "examples": [
         "Jak ćwiczysz? — Regularnie.",
         "Jaki jest plan? — Regularny."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "W 90–110 słowach opisz znajomej metodę nauki, jeden problem i daj dwie rady.",
       "speaking": "Porównaj naukę z nagrań z rozmową na żywo; użyj ponieważ i chociaż.",
       "selfCheck": "Zaznacz, które słowa opisują czynność, a które rzecz.",
       "handout": "03_hurra_3/01-jak-sie-uczyc/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/01-jak-sie-uczyc/audio.mp3",
         "slow": "03_hurra_3/01-jak-sie-uczyc/audio-wolno.mp3"
@@ -3299,19 +3213,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 2,
       "title": "Wyglądać jak milion dolarów",
-      "pages": "26–35",
       "review": "Opis wyglądu i stopniowanie przymiotników oraz przysłówków.",
       "focus": "Odróżniaj wyższy od wyżej; po od stosuj dopełniacz.",
       "examples": [
         "Kasia jest wyższa od Oli. Kasia siedzi wyżej niż Ola.",
         "Ten płaszcz jest najcieplejszy, ale tamten wygląda lepiej."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz w 90–110 słowach wygląd dwóch osób ze zdjęcia.",
       "speaking": "Wybierz zdjęcie i opisz także, co jest bliżej, a co dalej.",
       "selfCheck": "Sprawdź, czy przymiotnik zgadza się z rzeczownikiem.",
       "handout": "03_hurra_3/02-wyglad/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/02-wyglad/audio.mp3",
         "slow": "03_hurra_3/02-wyglad/audio-wolno.mp3"
@@ -3378,19 +3290,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 3,
       "title": "Jak żyjemy?",
-      "pages": "36–43",
       "review": "Warunki pracy i życia, wyrażanie zadowolenia, składnia liczebników.",
       "focus": "Porównaj dwie osoby pracują z pięć osób pracuje i analogicznie rozróżnij grupy męskoosobowe.",
       "examples": [
         "Dwaj technicy przyszli. Pięciu techników przyszło.",
         "Zamówiono cztery biurka i pięć lamp."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Opisz zmianę w pracy lub na kursie (100 słów). Podaj trzy liczby, zaletę oraz problem.",
       "speaking": "Porównaj pracę w domu i w biurze; podaj przykład i warunek zmiany zdania.",
       "selfCheck": "Zapisz liczebniki słownie i sprawdź formy po każdym z nich.",
       "handout": "03_hurra_3/03-jak-zyjemy/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/03-jak-zyjemy/audio.mp3",
         "slow": "03_hurra_3/03-jak-zyjemy/audio-wolno.mp3"
@@ -3457,19 +3367,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 4,
       "title": "Żyć za granicą",
-      "pages": "44–53",
       "review": "Migracja, odmiana liczebników i wyrażenia czasu.",
       "focus": "Odróżniaj od trzech miesięcy (trwa), przez trzy miesiące (okres) i trzy miesiące temu (punkt).",
       "examples": [
         "Mieszkam tu od dwóch lat.",
         "Rozmawiałam z trzema sąsiadami."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz wiadomość z trzema radami dla kogoś, kto przyjeżdża do twojego miasta.",
       "speaking": "Opowiedz o zmianie miejsca i o tym, czego nauczyłeś/nauczyłaś się po zmianie.",
       "selfCheck": "Użyj od, przez i temu w trzech różnych zdaniach.",
       "handout": "03_hurra_3/04-za-granica/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/04-za-granica/audio.mp3",
         "slow": "03_hurra_3/04-za-granica/audio-wolno.mp3"
@@ -3536,19 +3444,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 5,
       "title": "Powtórzenie 1",
-      "pages": "54–59",
       "review": "Powtórzenie materiału z jednostek 1–4.",
       "focus": "Połącz opis warunków z porównaniem i informacją o czasie.",
       "examples": [
         "W nowej grupie uczę się szybciej.",
         "Od pięciu tygodni ćwiczymy razem."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "W 100 słowach uzasadnij wybór kursu. Podaj dwa argumenty i jedną wadę.",
       "speaking": "Doradź komuś, kto wyjeżdża na krótki kontrakt za granicę.",
       "selfCheck": "Wykonaj zadania bez notatek; powtórz najsłabszą konstrukcję po dwóch dniach.",
       "handout": "03_hurra_3/05-powtorzenie-1/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/05-powtorzenie-1/audio.mp3",
         "slow": "03_hurra_3/05-powtorzenie-1/audio-wolno.mp3"
@@ -3615,19 +3521,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 6,
       "title": "Muszę załatwić kilka spraw",
-      "pages": "60–69",
       "review": "Załatwianie spraw, mieć + bezokolicznik, alternacja ę : ą, odmiana rzeczowników na -ę.",
       "focus": "Rozpoznaj polecenie ma pan złożyć i uprzejmie zapytaj o wymagania.",
       "examples": [
         "Mam dostarczyć wniosek do piątku.",
         "Proszę podać imię; bez imienia wniosek jest niekompletny."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz formalne pytanie o termin, dane i sposób dostarczenia dokumentu (90–110 słów).",
       "speaking": "W urzędzie brakuje jednego dokumentu. Poproś o zgodę na późniejsze dostarczenie.",
       "selfCheck": "Użyj uprzejmej prośby oraz jednej konstrukcji mam + bezokolicznik.",
       "handout": "03_hurra_3/06-w-urzedzie/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/06-w-urzedzie/audio.mp3",
         "slow": "03_hurra_3/06-w-urzedzie/audio-wolno.mp3"
@@ -3694,19 +3598,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 7,
       "title": "Usługi",
-      "pages": "70–79",
       "review": "Rozmowa z fachowcem; odmiana przymiotnikowa rzeczowników, imion i nazwisk.",
       "focus": "Ćwicz formy ze znajomym / panią Majewską w konkretnym zgłoszeniu.",
       "examples": [
         "Polecił mi go znajomy. Rozmawiałem ze znajomym.",
         "Proszę o kontakt z panią Majewską."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "W 80–100 słowach zgłoś usterkę i poproś o wycenę oraz termin.",
       "speaking": "Zadzwoń do serwisu: wyjaśnij problem, zadaj pytanie i potwierdź termin.",
       "selfCheck": "Powtórz nazwisko, rzecz do naprawy i termin przed zakończeniem rozmowy.",
       "handout": "03_hurra_3/07-uslugi/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/07-uslugi/audio.mp3",
         "slow": "03_hurra_3/07-uslugi/audio-wolno.mp3"
@@ -3773,19 +3675,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 8,
       "title": "Pieniądze szczęścia nie dają…",
-      "pages": "80–89",
       "review": "Wydatki, oszczędzanie, pewność i niepewność; odmiana pieniądz i miesiąc.",
       "focus": "Rozróżnij nie mam pieniędzy, o pieniądzach, za dwa miesiące i od dwóch miesięcy.",
       "examples": [
         "Rozmawiamy o pieniądzach.",
         "Od dwóch miesięcy ograniczam wydatki."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz 100–120 słów o jednym wydatku, który warto zmniejszyć, i jednym, którego nie chcesz ograniczać.",
       "speaking": "Podaj znajomemu dwie realistyczne rady, po czym zaznacz, czego nie jesteś pewien/pewna.",
       "selfCheck": "Użyj od i za z wyrażeniem czasu.",
       "handout": "03_hurra_3/08-pieniadze/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/08-pieniadze/audio.mp3",
         "slow": "03_hurra_3/08-pieniadze/audio-wolno.mp3"
@@ -3852,19 +3752,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 9,
       "title": "Weźmy się do roboty",
-      "pages": "90–99",
       "review": "Praca i gospodarka; zdania warunkowe oraz brak automatycznego cofania czasu w mowie zależnej.",
       "focus": "Porównaj realny jeśli z hipotetycznym gdyby.",
       "examples": [
         "Jeśli będę miał wolne, zapiszę się na kurs.",
         "Gdybym miał wolne, zapisałbym się na kurs."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz do zespołu plan A i plan B. Podaj warunek, datę i sposób kontaktu.",
       "speaking": "Przedstaw dwie możliwości pracy i powiedz, co wybrał(a)byś w każdej sytuacji.",
       "selfCheck": "Sprawdź osobę i rodzaj na końcu formy z -by.",
       "handout": "03_hurra_3/09-praca-i-warunki/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/09-praca-i-warunki/audio.mp3",
         "slow": "03_hurra_3/09-praca-i-warunki/audio-wolno.mp3"
@@ -3931,19 +3829,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 10,
       "title": "Powtórzenie 2",
-      "pages": "100–105",
       "review": "Powtórzenie jednostek 6–9, w tym zadania w formacie egzaminacyjnym.",
       "focus": "Ćwicz formalną prośbę, hipotetyczny plan i czas przyszły w jednej sytuacji.",
       "examples": [
         "Mam wysłać zgłoszenie do czwartku.",
         "Gdybym znała adres, wysłałabym list."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz krótkie ogłoszenie o kiermaszu i osobny formalny e-mail do urzędu.",
       "speaking": "Przedstaw plan osiedlowej imprezy i odpowiedz na zarzut, że jest zbyt droga.",
       "selfCheck": "W dwóch tekstach zachowaj odpowiednie formy zwracania się do czytelnika.",
       "handout": "03_hurra_3/10-powtorzenie-2/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/10-powtorzenie-2/audio.mp3",
         "slow": "03_hurra_3/10-powtorzenie-2/audio-wolno.mp3"
@@ -4010,19 +3906,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 11,
       "title": "Polityka? To mnie nie interesuje!",
-      "pages": "106–113",
       "review": "Wyrażanie ważności i dystansu; życie publiczne, odmiana rząd, konstrukcje z dopełniaczem.",
       "focus": "Wyraź własny pogląd bez przypisywania go wszystkim; ćwicz formy rządu / o rządzie.",
       "examples": [
         "To sprawa dużej wagi.",
         "Czytałam o decyzji rządu."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz 100–120 słów o jednej ważnej sprawie lokalnej i zaproponuj działanie.",
       "speaking": "Uzasadnij jeden priorytet dla dzielnicy, potem uprzejmie odpowiedz na inny pogląd.",
       "selfCheck": "Po chociaż przedstaw zastrzeżenie, a po ponieważ powód.",
       "handout": "03_hurra_3/11-sprawy-publiczne/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/11-sprawy-publiczne/audio.mp3",
         "slow": "03_hurra_3/11-sprawy-publiczne/audio-wolno.mp3"
@@ -4089,19 +3983,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 12,
       "title": "Mam do tego prawo!",
-      "pages": "114–123",
       "review": "Równouprawnienie i dyskusja; dopełniacz nazw państw oraz formy typu mieszkaniec i -anin.",
       "focus": "Zastosuj do + dopełniacz i odróżnij obywatele od mieszkańcy w opisie społeczności.",
       "examples": [
         "Wrócił do Czech.",
         "Egipcjanin → Egipcjanie; mieszkaniec → mieszkańcy."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Zaproponuj bibliotece jedno ułatwienie dla nowych mieszkańców i uzasadnij je (100 słów).",
       "speaking": "Przedstaw zaletę i koszt dwóch rozwiązań dla biblioteki, a potem wybierz jedno.",
       "selfCheck": "Oddziel opis problemu, propozycję i skutek; sprawdź liczbę mnogą nazw osób.",
       "handout": "03_hurra_3/12-rowne-prawa/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/12-rowne-prawa/audio.mp3",
         "slow": "03_hurra_3/12-rowne-prawa/audio-wolno.mp3"
@@ -4168,19 +4060,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 13,
       "title": "W żadnym wypadku!",
-      "pages": "124–133",
       "review": "Relacjonowanie zdarzeń, mowa zależna i odmiana zaimków dzierżawczych.",
       "focus": "Przy przekazywaniu informacji zmień mój na jej/jego zgodnie z kontekstem i zachowaj chronologię.",
       "examples": [
         "Ewa mówi: „Mój rower jest tu”. → Ewa mówi, że jej rower jest tutaj.",
         "Zadzwoń do mojego brata."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz relację (110–130 słów): okoliczności, jeden cytat w mowie zależnej, działania po zdarzeniu.",
       "speaking": "Zrelacjonuj drobny incydent i przekaż dwa pytania zadane przez świadka.",
       "selfCheck": "Wskaż, czyj jest każdy przedmiot, i nie zmieniaj bez powodu czasu zdarzenia.",
       "handout": "03_hurra_3/13-relacja-ze-zdarzenia/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/13-relacja-ze-zdarzenia/audio.mp3",
         "slow": "03_hurra_3/13-relacja-ze-zdarzenia/audio-wolno.mp3"
@@ -4247,19 +4137,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 14,
       "title": "W zgodzie z naturą",
-      "pages": "134–143",
       "review": "Ekologia, klimat, aprobata i protest; celownik w liczbie pojedynczej i mnogiej.",
       "focus": "Ćwicz pomagać / szkodzić / dzięki + celownik w argumentach.",
       "examples": [
         "Rośliny pomagają owadom.",
         "Dzięki nowej ścieżce mniej osób dojeżdża samochodem."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz do wspólnoty propozycję ekologiczną. Odpowiedz na jeden możliwy sprzeciw.",
       "speaking": "Odegraj spotkanie: przedstaw pomysł, wysłuchaj zastrzeżenia i uzgodnij kompromis.",
       "selfCheck": "Znajdź w swoim tekście jeden celownik w liczbie pojedynczej i jeden w mnogiej.",
       "handout": "03_hurra_3/14-natura/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/14-natura/audio.mp3",
         "slow": "03_hurra_3/14-natura/audio-wolno.mp3"
@@ -4326,19 +4214,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 15,
       "title": "Powtórzenie 3",
-      "pages": "144–149",
       "review": "Powtórzenie jednostek 11–14 oraz przygotowanie egzaminacyjne.",
       "focus": "Przećwicz argumentację, mowę zależną i celownik.",
       "examples": [
         "Powiedziała, że popiera ten pomysł.",
         "Projekt pomoże mieszkańcom."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Sporządź krótką notatkę z zebrania: propozycja, zastrzeżenie, decyzja i dalszy krok.",
       "speaking": "Przedstaw sąsiadowi obie strony sporu w 90 sekund.",
       "selfCheck": "Nie myl zgłoszenia propozycji z podjęciem decyzji.",
       "handout": "03_hurra_3/15-powtorzenie-3/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/15-powtorzenie-3/audio.mp3",
         "slow": "03_hurra_3/15-powtorzenie-3/audio-wolno.mp3"
@@ -4405,19 +4291,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 16,
       "title": "Czwarta władza",
-      "pages": "150–159",
       "review": "Media, kontakt w liście i rozmowie; nikt, nic, żaden oraz wołacz.",
       "focus": "Po zaimku przeczącym zachowaj nie przed czasownikiem.",
       "examples": [
         "Nikt nie potwierdził wiadomości.",
         "Panie Redaktorze, mam pytanie dotyczące artykułu."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz 90–110 słów do redakcji: wskaż nieścisłość, podaj poprawną wersję i poproś o korektę.",
       "speaking": "Telefon do redakcji: zapytaj o źródło bez oskarżeń i sparafrazuj odpowiedź.",
       "selfCheck": "Sprawdź parę nikt + nie i formę bezpośredniego zwrotu do odbiorcy.",
       "handout": "03_hurra_3/16-media/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/16-media/audio.mp3",
         "slow": "03_hurra_3/16-media/audio-wolno.mp3"
@@ -4484,19 +4368,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 17,
       "title": "Przejdźmy do rzeczy!",
-      "pages": "160–169",
       "review": "Namawianie, opis przedmiotu, zaimki zwrotne i tryb rozkazujący.",
       "focus": "Wskaż osobę wykonującą czynność: kupiła sobie, ale pomyślała o sobie; użyj -my w propozycji.",
       "examples": [
         "Przyjrzyjmy się temu urządzeniu.",
         "Kupiłem sobie lampkę, a siostrze dałem książkę."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz krótką wiadomość z propozycją zakupu, dwiema zaletami i ograniczeniem.",
       "speaking": "Uzgodnij jeden zakup z partnerem/partnerką. Zaproponuj konkretny krok w liczbie mnogiej.",
       "selfCheck": "Użyj co najmniej jednej propozycji z -my i wyjaśnij, komu służy rozwiązanie.",
       "handout": "03_hurra_3/17-przekonywanie/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/17-przekonywanie/audio.mp3",
         "slow": "03_hurra_3/17-przekonywanie/audio-wolno.mp3"
@@ -4563,19 +4445,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 18,
       "title": "Kultura",
-      "pages": "170–181",
       "review": "Książka, film i inne wydarzenia; opinia, relacja, miejscownik w wyrażeniach przyimkowych.",
       "focus": "Użyj miejscownika w o filmie, w galerii, po spektaklu, a w recenzji podaj uzasadnienie.",
       "examples": [
         "Po spektaklu rozmawialiśmy o zakończeniu.",
         "Przy wejściu do galerii jest kasa."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "Napisz recenzję (110–130 słów): temat, mocna strona, zastrzeżenie i konkretna rekomendacja.",
       "speaking": "Poleć lub odradź film komuś, kto go nie zna; nie zdradzaj zakończenia.",
       "selfCheck": "Każdą opinię poprzyj szczegółem, nie tylko oceną ciekawy.",
       "handout": "03_hurra_3/18-kultura/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/18-kultura/audio.mp3",
         "slow": "03_hurra_3/18-kultura/audio-wolno.mp3"
@@ -4642,19 +4522,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 19,
       "title": "W co wierzymy?",
-      "pages": "182–189",
       "review": "Formułowanie pytań i hipotez, jaki / który / czyj oraz tryb przypuszczający.",
       "focus": "Pytaj neutralnie o tradycje; przez który wybieraj, przez jaki pytaj o cechę.",
       "examples": [
         "Które spotkanie wybierzesz? Jakie jest to spotkanie?",
         "Czyj to zwyczaj? Gdybym nie wiedziała, zapytałabym gospodarza."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "W 100–120 słowach opisz tradycję i wyjaśnij, jak można uprzejmie o nią zapytać.",
       "speaking": "Przeprowadź krótką rozmowę o zwyczajach; zadaj trzy otwarte pytania i jedno o hipotetyczną sytuację.",
       "selfCheck": "Sprawdź rodzaj zaimków i nie utożsamiaj obyczaju jednej osoby z obyczajem wszystkich.",
       "handout": "03_hurra_3/19-pytania-i-hipotezy/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/19-pytania-i-hipotezy/audio.mp3",
         "slow": "03_hurra_3/19-pytania-i-hipotezy/audio-wolno.mp3"
@@ -4721,19 +4599,17 @@ globalThis.POLISH_B1_DATA = {
       "group": "book-3",
       "number": 20,
       "title": "Powtórzenie końcowe",
-      "pages": "190–195",
-      "review": "Powtórzenie oraz zadania przygotowujące do egzaminu; transkrypcje książkowe zaczynają się dalej, na stronie PDF 196.",
+      "review": "Powtórzenie oraz zadania przygotowujące do egzaminu.",
       "focus": "Połącz aspekt, kontrast, zgodę orzeczenia i wypowiedź ustną; rozwiązuj pod presją czasu.",
       "examples": [
         "Nowi uczestnicy już przyszli, ale nowe uczestniczki jeszcze jadą.",
         "Mimo że padało, przedstawienie odbyło się na zewnątrz."
       ],
-      "reading": "W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).",
+      "reading": "",
       "writing": "W 20 minut napisz e-mail do organizatora: opisz zmianę, podaj jej skutek i poproś o nowe rozwiązanie.",
       "speaking": "Nagraj opis wybranej fotografii i krótki monolog o zmianie planów. Uzgodnij nowy termin z partnerem.",
       "selfCheck": "Podaj wyniki osobno dla każdego zadania; popraw jeden błąd przed przejściem do mocku oficjalnego.",
       "handout": "03_hurra_3/20-powtorzenie-koncowe/README.md",
-      "textbook": "",
       "audio": {
         "normal": "03_hurra_3/20-powtorzenie-koncowe/audio.mp3",
         "slow": "03_hurra_3/20-powtorzenie-koncowe/audio-wolno.mp3"
@@ -4800,7 +4676,6 @@ globalThis.POLISH_B1_DATA = {
       "group": "priority",
       "number": null,
       "title": "Cases · przypadki",
-      "pages": "",
       "review": "Work out what requires the case, then change the adjective and noun together. In Piszę do nowej koleżanki, do calls for the genitive, and both words change. Learn phrases as patterns rather than translating English “to” into a single Polish case.\n\nCase | Example cue | Model\n\nMianownik · nominative | subject (kto? co?) | Nowa koleżanka pracuje tutaj.\nDopełniacz · genitive | do, obok, bez; direct-object negation | Idę do nowej koleżanki. Nie mam czasu.\nCelownik · dative | pomagać, dziękować (komu?) | Pomagam nowej koleżance.\nBiernik · accusative | direct object of widzieć; na for this destination | Widzę nową koleżankę. Idę na plażę.\nNarzędnik · instrumental | z meaning “with”; profession after być | Rozmawiam z nową koleżanką. Jestem kierowcą.\nMiejscownik · locative | o a topic; w/na a location | Mówię o nowej koleżance. Jestem na plaży.\nWołacz · vocative | direct address | Panie doktorze, czy mogę zapytać?",
       "focus": "Write each answer, then name the case aloud. A correct answer requires both the form and the case name.",
       "examples": [],
@@ -4809,7 +4684,6 @@ globalThis.POLISH_B1_DATA = {
       "speaking": "Transfer to listening and speaking: play Book 1 Unit 13. Note two places, then say where you are, where you're going and where you came from using a different city or venue. Finally, add a sentence saying whom you helped there.",
       "selfCheck": "",
       "handout": "05_trening/01-przypadki/README.md",
-      "textbook": "",
       "audio": {
         "normal": "01_hurra_1/13-kierunek-i-miejsce/audio.mp3",
         "slow": "01_hurra_1/13-kierunek-i-miejsce/audio-wolno.mp3"
@@ -4935,7 +4809,6 @@ globalThis.POLISH_B1_DATA = {
       "group": "priority",
       "number": null,
       "title": "Past tense · czas przeszły",
-      "pages": "",
       "review": "Make two decisions in this order: process/repetition or a completed event? Then who did it? Wczoraj pisałam e-mail says I was writing or spent time on it; wczoraj napisałam e-mail says I got it written. Wczoraj alone does not choose the aspect.\n\nSubject | Example forms\n\nja · male / female | czytałem / czytałam\nty · male / female | czytałeś / czytałaś\non / ona / ono | czytał / czytała / czytało\nmy · męskoosobowy / niemęskoosobowy | czytaliśmy / czytałyśmy\nwy · męskoosobowy / niemęskoosobowy | czytaliście / czytałyście\noni / one | czytali / czytały\n\nPractise irregular pairs out loud: szedłem / szłam, jadłem / jadłam, mogłem / mogłam, wziąłem / wzięłam. Keep się when the verb needs it: przeprowadziłam się.",
       "focus": "",
       "examples": [],
@@ -4944,7 +4817,6 @@ globalThis.POLISH_B1_DATA = {
       "speaking": "Transfer: listen to Book 2 Unit 3, then retell it as if it happened to two friends. Record a 60-second story about your day with one ongoing action interrupted by something and one action that you finished. Listen back just for the verb forms.",
       "selfCheck": "",
       "handout": "05_trening/02-czas-przeszly/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/03-daty-i-aspekt/audio.mp3",
         "slow": "02_hurra_2/03-daty-i-aspekt/audio-wolno.mp3"
@@ -5070,7 +4942,6 @@ globalThis.POLISH_B1_DATA = {
       "group": "priority",
       "number": null,
       "title": "Plural forms · liczba mnoga",
-      "pages": "",
       "review": "Compare whole phrases. With a masculine-personal group, including an ordinary mixed-gender group described as studenci, use forms such as ci nowi studenci przyszli. With the feminine noun studentki, use te nowe studentki przyszły. With other non-masculine-personal nouns, use forms like te nowe autobusy przyjechały and te małe dzieci przyszły. Agreement follows the grammar of the actual noun, not just who is in the room: nowe osoby przyszły even if the group includes men.\n\nContext | Męskoosobowy | Niemęskoosobowy\n\nSubject (nominative) | ci nowi studenci | te nowe studentki\nPositive direct object (accusative) | widzę tych nowych studentów | widzę te nowe studentki\nRecipient (dative) | pomagam nowym studentom | pomagam nowym studentkom\nWith someone (instrumental) | z nowymi studentami | z nowymi studentkami\nAbout someone (locative) | o nowych studentach | o nowych studentkach",
       "focus": "",
       "examples": [],
@@ -5079,7 +4950,6 @@ globalThis.POLISH_B1_DATA = {
       "speaking": "Transfer: listen to Book 2 Unit 2. Retell it once about kierowcy and once about kierowczynie. Change the pronouns, adjectives and past-tense endings as needed. Check your recording one sentence at a time.",
       "selfCheck": "",
       "handout": "05_trening/03-liczba-mnoga/README.md",
-      "textbook": "",
       "audio": {
         "normal": "02_hurra_2/02-praca-i-liczba-mnoga/audio.mp3",
         "slow": "02_hurra_2/02-praca-i-liczba-mnoga/audio-wolno.mp3"
@@ -5205,7 +5075,6 @@ globalThis.POLISH_B1_DATA = {
       "group": "exam",
       "number": null,
       "title": "Start here: placement check",
-      "pages": "",
       "review": "Do this once before Week 1, without a dictionary or grammar chart. Allow about 45 minutes. Keep your answers and a recording so that you can compare them with your Week 22 work. This is a placement exercise, not a prediction of your official score.",
       "focus": "",
       "examples": [],
@@ -5214,7 +5083,6 @@ globalThis.POLISH_B1_DATA = {
       "speaking": "Prepare for 2 minutes, then record 90 seconds without reading a script. Opowiedz o ostatnim weekendzie: dokąd poszedłeś/poszłaś, co się stało i co zrobisz inaczej następnym razem? After recording, listen back once and note one thing you communicated well and two forms you want to fix.\n\nOpen the key and placement guidance only after all five parts. Use the slower track for correction if needed; don't count answers changed after listening to it.",
       "selfCheck": "- Listening/reading: below 4/5 in either section → do an extra short listening or reading session every week through Week 12. For listening, replay with the transcript only after you score your first attempt.\n- Grammar: if you miss 2+ of items 1–6, give Book 1 extra time (especially cases, past and future forms). Items 7–8 preview B1: log mistakes but don't let them delay your start.\n- Writing and speaking: mark whether you addressed each instruction, used an appropriate register, connected ideas, and could be understood without guessing. Ask a tutor to flag errors that change meaning. Keep exact examples, not just a score.\n- Retest a skill only after 2–3 practice sessions. Use a fresh task to avoid confusing memorization with progress.",
       "handout": "00_start/README.md",
-      "textbook": "",
       "audio": {
         "normal": "00_start/audio.mp3",
         "slow": "00_start/audio-wolno.mp3"
@@ -5378,7 +5246,6 @@ globalThis.POLISH_B1_DATA = {
       "group": "exam",
       "number": null,
       "title": "Week 22: original B1 checkpoint",
-      "pages": "",
       "review": "This is a practice circuit, not an official paper. Use it to decide what you need to repair before a full mock. Allow about 65 minutes. For listening, start with the regular Polish MP3, play it twice, and keep the slow recording, transcript and key closed until scoring.",
       "focus": "",
       "examples": [],
@@ -5387,7 +5254,6 @@ globalThis.POLISH_B1_DATA = {
       "speaking": "1. Opis: Wyobraź sobie salę, w której mieszkańcy wymieniają używane przedmioty. Opisz miejsce, ludzi i ich działania przez minutę. This is an imagined scene, not an official picture task.\n2. Monolog: Opowiedz, co zrobił(a)byś, gdyby w twojej dzielnicy zostało otwarte takie miejsce. Podaj powód i przykład. Speak for 90–120 seconds.\n3. Rozmowa: Twój rozmówca chce organizować dyżury w soboty, a ty możesz pomagać tylko w tygodniu. Zaproponuj inne rozwiązanie i uzgodnijcie konkretny termin. Use a partner if possible, otherwise record both sides in turn.",
       "selfCheck": "Score 1 point per listening question, reading item with justification, and grammar item. Score these separately. For writing, underline where you address each instruction; check agreement, punctuation and formal register. For speaking, check that you can give a reason and sustain the interaction (suggest, respond, agree). Ask a Polish speaker or tutor to comment on your two weakest points in each productive task. Pick two errors from any low-scoring section and redo them with a fresh example before the next mock.",
       "handout": "04_egzamin/22-sprawdzian/README.md",
-      "textbook": "",
       "audio": {
         "normal": "04_egzamin/22-sprawdzian/audio.mp3",
         "slow": "04_egzamin/22-sprawdzian/audio-wolno.mp3"

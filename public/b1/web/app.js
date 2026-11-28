@@ -85,7 +85,7 @@
     ul.textContent = '';
     lessons.filter(function (l) { return state.group === 'all' || l.group === state.group; }).forEach(function (l) {
       var b = el('button', { type: 'button', 'aria-current': l.id === cur.id ? 'true' : null, 'data-id': l.id, on: { click: function () { open(l.id, true); } } }, [
-        el('span', { 'class': 'num', text: groupLabel(l.group) + (l.pages ? ' · p. ' + l.pages : '') }),
+        el('span', { 'class': 'num', text: groupLabel(l.group) }),
         el('span', { lang: 'pl', text: lessonName(l) }),
         state.done[l.id] ? el('span', { 'class': 'done', text: ' ✓', 'aria-label': ' (marked done)' }) : null
       ]);
@@ -108,7 +108,7 @@
   function renderLesson() {
     if (!(state.tab === 'practice' && ps && ps.lesson === cur.id)) stopAudio($('panel'));
     $('app').hidden = false;
-    $('crumb').textContent = groupLabel(cur.group) + (cur.pages ? ' · pages ' + cur.pages : '');
+    $('crumb').textContent = groupLabel(cur.group);
     $('lesson-title').textContent = lessonName(cur);
     var idx = lessons.indexOf(cur);
     $('lesson-meta').textContent = 'Lesson ' + (idx + 1) + ' of ' + lessons.length + (state.done[cur.id] ? ' · marked done' : '');
@@ -146,7 +146,6 @@
     p.appendChild(nav);
     if (!canSave) p.appendChild(el('p', { 'class': 'fb cmp', text: 'Progress cannot be saved in this browser. You can still study; it will reset when you close the page.' }));
     var links = el('div', { 'class': 'row' });
-    if (l.textbook) links.appendChild(el('a', { 'class': 'btn alt', href: url(l.textbook), target: '_blank', rel: 'noopener', text: 'Original textbook PDF' }));
     if (l.handout) links.appendChild(el('a', { 'class': 'btn alt', href: url(l.handout), target: '_blank', rel: 'noopener', text: 'Lesson handout' }));
     if (links.children.length) p.appendChild(links);
 
@@ -161,7 +160,7 @@
     section(p, 'Writing', l.writing);
     section(p, 'Speaking', l.speaking);
     section(p, 'Self-check', l.selfCheck);
-    if (!l.review && !l.focus && !l.reading && !(l.examples && l.examples.length)) p.appendChild(el('p', { 'class': 'fb', text: 'This lesson has no summary text yet. Use the handout or textbook links above.' }));
+    if (!l.review && !l.focus && !l.reading && !(l.examples && l.examples.length)) p.appendChild(el('p', { 'class': 'fb', text: 'This lesson has no summary yet. See the lesson handout for practice.' }));
   }
   function renderAudio(p, l, inPractice) {
     var a = l.audio;

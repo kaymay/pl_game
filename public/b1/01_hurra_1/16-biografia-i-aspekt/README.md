@@ -1,17 +1,11 @@
 # 16. Urodziłem się w Polsce.
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 132; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **132–135**.
-- Początek numeracji drukowanej: **130**.
 - Zweryfikowana powtórka: Biografia; czas przeszły dokonany oraz zestawienie procesu i rezultatu.
 - Cel ćwiczeń: Odróżnij trwającą czynność od decyzji lub zakończonego wydarzenia.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 

@@ -1,17 +1,11 @@
 # 08. Może pójdziemy do kina?
 
-[Indeks pakietu](../INDEX.md) · Oryginalny podręcznik — własny legalny podręcznik, strona przeglądarki 68; numeracja drukowana poniżej
+[Indeks pakietu](../INDEX.md)
 
-## Najpierw: podręcznik i cel
+## Cel lekcji i powtórka
 
-- Strony PDF (numeracja przeglądarki, od 1, zakres włącznie): **68–77**.
-- Początek numeracji drukowanej: **66**.
 - Zweryfikowana powtórka: Propozycje i umawianie się; dopełniacz po *do* i przy negacji, biernik po *na* w celu ruchu.
 - Cel ćwiczeń: Ustal godzinę i użyj *do kina / na film / nie mam czasu*.
-
-## Czytanie z podręcznikiem
-
-W podanym zakresie wybierz krótki tekst, dialog albo polecenie. Zapisz jego główną myśl w jednym zdaniu. Wskaż szczegół, który uzasadnia twoją odpowiedź, i znajdź przykład formy omawianej w lekcji (jeśli występuje).
 
 ## Przykłady modelowe
 
